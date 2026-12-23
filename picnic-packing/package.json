@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-picnic-packing",
+  "version": "0.1.0",
+  "description": "Check sample picnic equipment, track item progress and reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "picnic-packing.css",
+    "picnic-packing.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "picnic-packing"
+  }
+}
