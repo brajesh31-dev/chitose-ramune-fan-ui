@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-lunch-portions",
+  "version": "0.1.0",
+  "description": "Calculate sample spare picnic portions from individual servings, guests and extra portions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lunch-portions.css",
+    "lunch-portions.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "lunch-portions"
+  }
+}
