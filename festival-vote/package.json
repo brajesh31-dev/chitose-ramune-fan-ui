@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-festival-vote",
+  "version": "0.1.0",
+  "description": "Tally sample anonymous local votes for original festival options, with undo and no external submissions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-vote.css",
+    "festival-vote.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "festival-vote"
+  }
+}
