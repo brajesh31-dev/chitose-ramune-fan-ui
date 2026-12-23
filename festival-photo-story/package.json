@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-festival-photo-story",
+  "version": "0.1.0",
+  "description": "Arrange four original illustrated festival photos in a magazine collage, write captions, switch layout, export the story and undo edits.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-photo-story.css",
+    "festival-photo-story.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "festival-photo-story"
+  }
+}
