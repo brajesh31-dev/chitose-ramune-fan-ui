@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-photo-print-sort",
+  "version": "0.1.0",
+  "description": "Arrange sample festival photo prints by title, time or favorite status.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "photo-print-sort.css",
+    "photo-print-sort.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "photo-print-sort"
+  }
+}
