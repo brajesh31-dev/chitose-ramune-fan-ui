@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-invitation-preview",
+  "version": "0.1.0",
+  "description": "Compose and preview a fictional school festival invitation without sending it.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "invitation-preview.css",
+    "invitation-preview.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "invitation-preview"
+  }
+}
