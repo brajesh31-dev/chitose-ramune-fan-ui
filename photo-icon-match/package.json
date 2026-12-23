@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-photo-icon-match",
+  "version": "0.1.0",
+  "description": "Match pairs of sample festival symbols with keyboard-accessible memory cards.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "photo-icon-match.css",
+    "photo-icon-match.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "photo-icon-match"
+  }
+}
