@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-canteen-queue",
+  "version": "0.1.0",
+  "description": "Manage sample canteen order numbers with first-in serving and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "canteen-queue.css",
+    "canteen-queue.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "canteen-queue"
+  }
+}
