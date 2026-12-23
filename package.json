@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional school festival and friendship controls inspired by Chitose Is in the Ramune Bottle.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "festival-photo-story",
+    "photo-print-sort",
+    "class-timetable",
+    "event-countdown",
+    "poster-size",
+    "festival-banner",
+    "caption-notebook",
+    "picnic-blanket",
+    "lunch-portions",
+    "canteen-queue",
+    "ramune-color",
+    "picnic-packing",
+    "weather-schedule",
+    "study-flashcards",
+    "classroom-booklist",
+    "quote-card",
+    "whiteboard-tasks",
+    "club-practice-time",
+    "presentation-layout",
+    "citrus-tile-pattern",
+    "photo-icon-match",
+    "school-route-diagram",
+    "album-bookmarks",
+    "festival-vote",
+    "invitation-preview"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "school-festival",
+    "photo-collage",
+    "friendship",
+    "accessibility"
+  ]
+}
