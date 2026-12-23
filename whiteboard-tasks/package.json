@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-whiteboard-tasks",
+  "version": "0.1.0",
+  "description": "Add original sample class tasks, move them to complete and delete entries.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "whiteboard-tasks.css",
+    "whiteboard-tasks.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "whiteboard-tasks"
+  }
+}
