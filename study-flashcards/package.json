@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/chitose-ramune-study-flashcards",
+  "version": "0.1.0",
+  "description": "Review original sample vocabulary flashcards, flip the answer and move through the deck.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "study-flashcards.css",
+    "study-flashcards.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
+    "directory": "study-flashcards"
+  }
+}
