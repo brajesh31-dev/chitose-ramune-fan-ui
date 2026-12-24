@@ -1,0 +1,16 @@
+{
+  "component": "lunch-portions",
+  "title": "Lunch Portions",
+  "description": "Change fictional guest count to ten.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#people",
+      "value": "10"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "24 portions"
+  }
+}
