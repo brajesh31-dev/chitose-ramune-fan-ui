@@ -1,0 +1,18 @@
+{
+  "slug": "lunch-portions",
+  "title": "Lunch Portions",
+  "category": "Picnic",
+  "description": "Calculate sample spare picnic portions from individual servings, guests and extra portions.",
+  "package": "@brajesh31-dev/chitose-ramune-lunch-portions",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "lunch-portions.css",
+  "script": "lunch-portions.js",
+  "art": "assets/lunch-portions.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
