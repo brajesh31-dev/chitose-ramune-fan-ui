@@ -1,0 +1,19 @@
+{
+  "component": "classroom-booklist",
+  "title": "Classroom Booklist",
+  "description": "Mark Summer Sky read and hide completed items.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Summer Sky\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "#hide"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 READ"
+  }
+}
