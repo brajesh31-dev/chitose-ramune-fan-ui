@@ -1,0 +1,19 @@
+{
+  "component": "photo-print-sort",
+  "title": "Photo Print Sort",
+  "description": "Mark Picnic as favorite and show favorites only.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#prints .card:nth-child(3) button"
+    },
+    {
+      "kind": "click",
+      "selector": "#only"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 PRINTS"
+  }
+}
