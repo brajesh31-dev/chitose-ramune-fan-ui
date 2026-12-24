@@ -1,0 +1,21 @@
+{
+  "component": "festival-banner",
+  "title": "Festival Banner",
+  "description": "Edit banner text and stripe pitch.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#text",
+      "value": "Picnic"
+    },
+    {
+      "kind": "value",
+      "selector": "#pitch",
+      "value": "30"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "30 PX STRIPES"
+  }
+}
