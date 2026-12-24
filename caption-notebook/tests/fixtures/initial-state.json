@@ -1,0 +1,26 @@
+{
+  "summary": "0 CAPTIONED",
+  "status": "",
+  "controls": {
+    "photo": {
+      "value": "Gate",
+      "checked": null,
+      "disabled": false
+    },
+    "caption": {
+      "value": "Morning sunshine",
+      "checked": null,
+      "disabled": false
+    },
+    "save": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
