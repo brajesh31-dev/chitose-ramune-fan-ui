@@ -1,0 +1,18 @@
+{
+  "slug": "study-flashcards",
+  "title": "Study Flashcards",
+  "category": "Classroom",
+  "description": "Review original sample vocabulary flashcards, flip the answer and move through the deck.",
+  "package": "@brajesh31-dev/chitose-ramune-study-flashcards",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "study-flashcards.css",
+  "script": "study-flashcards.js",
+  "art": "assets/study-flashcards.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
