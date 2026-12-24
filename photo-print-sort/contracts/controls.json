@@ -1,0 +1,46 @@
+{
+  "component": "photo-print-sort",
+  "controls": [
+    {
+      "id": "sort",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Order",
+      "value": "Time",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Time",
+          "label": "Time"
+        },
+        {
+          "value": "Title",
+          "label": "Title"
+        },
+        {
+          "value": "Favorites",
+          "label": "Favorites"
+        }
+      ]
+    },
+    {
+      "id": "only",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": false,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
