@@ -1,0 +1,33 @@
+{
+  "component": "ramune-color",
+  "controls": [
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Glass color",
+      "value": "#79cfdc",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "label",
+      "tag": "input",
+      "type": "text",
+      "label": "Label",
+      "value": "Summer",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
