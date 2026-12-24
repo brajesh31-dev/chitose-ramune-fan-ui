@@ -1,0 +1,16 @@
+{
+  "summary": "0/0 COMPLETE",
+  "status": "",
+  "controls": {
+    "task": {
+      "value": "Arrange photos",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
