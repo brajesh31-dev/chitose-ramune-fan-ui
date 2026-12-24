@@ -1,0 +1,16 @@
+{
+  "component": "club-practice-time",
+  "title": "Club Practice Time",
+  "description": "Reduce sample session count to three.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "3"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "70 minutes"
+  }
+}
