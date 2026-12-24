@@ -1,0 +1,18 @@
+{
+  "slug": "class-timetable",
+  "title": "Class Timetable",
+  "category": "Festival",
+  "description": "Add sample festival activities to a shared day and flag overlapping time windows.",
+  "package": "@brajesh31-dev/chitose-ramune-class-timetable",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "class-timetable.css",
+  "script": "class-timetable.js",
+  "art": "assets/class-timetable.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
