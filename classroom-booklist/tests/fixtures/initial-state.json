@@ -1,0 +1,16 @@
+{
+  "summary": "0/4 READ",
+  "status": "",
+  "controls": {
+    "hide": {
+      "value": "on",
+      "checked": false,
+      "disabled": false
+    },
+    "clear": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
