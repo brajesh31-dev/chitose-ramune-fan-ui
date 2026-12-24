@@ -1,0 +1,18 @@
+{
+  "slug": "event-countdown",
+  "title": "Event Countdown",
+  "category": "Festival",
+  "description": "Calculate days between two selected sample festival dates.",
+  "package": "@brajesh31-dev/chitose-ramune-event-countdown",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "event-countdown.css",
+  "script": "event-countdown.js",
+  "art": "assets/event-countdown.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
