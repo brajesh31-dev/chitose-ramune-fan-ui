@@ -1,0 +1,60 @@
+{
+  "component": "quote-card",
+  "controls": [
+    {
+      "id": "text",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Original quote",
+      "value": "A bright day with friends.",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "align",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Alignment",
+      "value": "left",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "left",
+          "label": "left"
+        },
+        {
+          "value": "center",
+          "label": "center"
+        },
+        {
+          "value": "right",
+          "label": "right"
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "tag": "input",
+      "type": "range",
+      "label": "Size",
+      "value": "22",
+      "checked": null,
+      "disabled": false,
+      "min": "18",
+      "max": "35",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
