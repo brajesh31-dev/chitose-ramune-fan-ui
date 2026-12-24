@@ -1,0 +1,18 @@
+{
+  "slug": "picnic-blanket",
+  "title": "Picnic Blanket",
+  "category": "Picnic",
+  "description": "Lay out sample picnic blanket spots and count the chosen places.",
+  "package": "@brajesh31-dev/chitose-ramune-picnic-blanket",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "picnic-blanket.css",
+  "script": "picnic-blanket.js",
+  "art": "assets/picnic-blanket.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
