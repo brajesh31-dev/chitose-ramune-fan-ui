@@ -9,11 +9,19 @@
     "festival-banner.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/chitose-ramune-fan-ui.git",
     "directory": "festival-banner"
-  }
+  },
+  "private": true
 }
