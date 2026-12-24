@@ -1,0 +1,26 @@
+{
+  "summary": "0 OVERLAPS",
+  "status": "",
+  "controls": {
+    "name": {
+      "value": "Banner workshop",
+      "checked": null,
+      "disabled": false
+    },
+    "start": {
+      "value": "10:00",
+      "checked": null,
+      "disabled": false
+    },
+    "end": {
+      "value": "11:00",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
