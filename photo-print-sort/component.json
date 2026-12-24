@@ -1,0 +1,18 @@
+{
+  "slug": "photo-print-sort",
+  "title": "Photo Print Sort",
+  "category": "Festival",
+  "description": "Arrange sample festival photo prints by title, time or favorite status.",
+  "package": "@brajesh31-dev/chitose-ramune-photo-print-sort",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-print-sort.css",
+  "script": "photo-print-sort.js",
+  "art": "assets/photo-print-sort.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
