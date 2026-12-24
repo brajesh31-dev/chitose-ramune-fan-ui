@@ -1,0 +1,33 @@
+{
+  "component": "festival-photo-story",
+  "title": "Festival Photo Story",
+  "description": "Move Picnic blanket to the first frame, save a new caption, then switch strip layout.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Select Picnic blanket\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "#move"
+    },
+    {
+      "kind": "value",
+      "selector": "#caption",
+      "value": "Summer picnic"
+    },
+    {
+      "kind": "click",
+      "selector": "#save"
+    },
+    {
+      "kind": "value",
+      "selector": "#layout",
+      "value": "strip"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "4 UNIQUE PRINTS · STRIP"
+  }
+}
