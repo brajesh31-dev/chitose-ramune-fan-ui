@@ -1,0 +1,15 @@
+{
+  "component": "class-timetable",
+  "title": "Class Timetable",
+  "description": "Add the default activity window and count its conflict with Welcome.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 OVERLAPS"
+  }
+}
