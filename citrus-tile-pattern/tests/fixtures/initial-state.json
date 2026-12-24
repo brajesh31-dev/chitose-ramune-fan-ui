@@ -1,0 +1,16 @@
+{
+  "summary": "0 COLORED",
+  "status": "",
+  "controls": {
+    "mirror": {
+      "value": "on",
+      "checked": true,
+      "disabled": false
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
