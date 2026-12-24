@@ -1,0 +1,33 @@
+{
+  "component": "poster-size",
+  "controls": [
+    {
+      "id": "width",
+      "tag": "input",
+      "type": "range",
+      "label": "Width units",
+      "value": "20",
+      "checked": null,
+      "disabled": false,
+      "min": "10",
+      "max": "40",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "height",
+      "tag": "input",
+      "type": "range",
+      "label": "Height units",
+      "value": "30",
+      "checked": null,
+      "disabled": false,
+      "min": "10",
+      "max": "40",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
