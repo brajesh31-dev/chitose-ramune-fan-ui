@@ -1,0 +1,33 @@
+{
+  "component": "whiteboard-tasks",
+  "controls": [
+    {
+      "id": "task",
+      "tag": "input",
+      "type": "text",
+      "label": "Task",
+      "value": "Arrange photos",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add task",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
