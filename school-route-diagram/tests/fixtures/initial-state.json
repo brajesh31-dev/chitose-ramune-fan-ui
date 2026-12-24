@@ -1,0 +1,11 @@
+{
+  "summary": "Gate → Gallery → Stage",
+  "status": "",
+  "controls": {
+    "route": {
+      "value": "Gallery",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
