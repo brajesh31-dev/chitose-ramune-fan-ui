@@ -1,0 +1,30 @@
+{
+  "component": "presentation-layout",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "slide",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "heading",
+      "tag": "strong",
+      "role": null
+    },
+    {
+      "id": "content",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
