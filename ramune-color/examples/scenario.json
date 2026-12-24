@@ -1,0 +1,21 @@
+{
+  "component": "ramune-color",
+  "title": "Ramune Color",
+  "description": "Recolor the imaginary bottle and replace its label.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#color",
+      "value": "#ffdb60"
+    },
+    {
+      "kind": "value",
+      "selector": "#label",
+      "value": "Picnic"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "#FFDB60"
+  }
+}
