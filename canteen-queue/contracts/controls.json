@@ -1,0 +1,47 @@
+{
+  "component": "canteen-queue",
+  "controls": [
+    {
+      "id": "next",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add order",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "serve",
+      "tag": "button",
+      "type": "submit",
+      "label": "Serve first",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo serve",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
