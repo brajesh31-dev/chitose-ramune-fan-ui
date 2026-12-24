@@ -1,0 +1,18 @@
+{
+  "slug": "weather-schedule",
+  "title": "Weather Schedule",
+  "category": "Picnic",
+  "description": "Choose an imaginary weather scenario and see alternate sample festival activity cards.",
+  "package": "@brajesh31-dev/chitose-ramune-weather-schedule",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "weather-schedule.css",
+  "script": "weather-schedule.js",
+  "art": "assets/weather-schedule.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
