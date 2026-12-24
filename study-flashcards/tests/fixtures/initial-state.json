@@ -1,0 +1,21 @@
+{
+  "summary": "1/3 · QUESTION",
+  "status": "",
+  "controls": {
+    "flip": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "prev": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "next": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
