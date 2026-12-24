@@ -1,0 +1,15 @@
+{
+  "component": "study-flashcards",
+  "title": "Study Flashcards",
+  "description": "Flip the first vocabulary card to its answer.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#flip"
+    }
+  ],
+  "expected": {
+    "selector": "#card",
+    "text": "Blue-green"
+  }
+}
