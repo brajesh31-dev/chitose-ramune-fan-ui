@@ -1,0 +1,33 @@
+{
+  "component": "citrus-tile-pattern",
+  "controls": [
+    {
+      "id": "mirror",
+      "tag": "input",
+      "type": "checkbox",
+      "label": "",
+      "value": "on",
+      "checked": true,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset tiles",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
