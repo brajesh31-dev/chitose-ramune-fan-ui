@@ -1,0 +1,32 @@
+{
+  "component": "weather-schedule",
+  "controls": [
+    {
+      "id": "sky",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Fictional sky",
+      "value": "Sunny",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Sunny",
+          "label": "Sunny"
+        },
+        {
+          "value": "Cloudy",
+          "label": "Cloudy"
+        },
+        {
+          "value": "Rainy",
+          "label": "Rainy"
+        }
+      ]
+    }
+  ]
+}
