@@ -1,0 +1,18 @@
+{
+  "slug": "citrus-tile-pattern",
+  "title": "Citrus Tile Pattern",
+  "category": "Archive",
+  "description": "Cycle decorative citrus colors in a symmetric grid pattern.",
+  "package": "@brajesh31-dev/chitose-ramune-citrus-tile-pattern",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "citrus-tile-pattern.css",
+  "script": "citrus-tile-pattern.js",
+  "art": "assets/citrus-tile-pattern.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
