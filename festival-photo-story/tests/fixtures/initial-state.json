@@ -1,0 +1,41 @@
+{
+  "summary": "4 UNIQUE PRINTS · GRID",
+  "status": "",
+  "controls": {
+    "position": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "move": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "caption": {
+      "value": "Morning at the gate",
+      "checked": null,
+      "disabled": false
+    },
+    "save": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "layout": {
+      "value": "grid",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
