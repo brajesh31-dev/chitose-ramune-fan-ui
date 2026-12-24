@@ -1,0 +1,15 @@
+{
+  "component": "caption-notebook",
+  "title": "Caption Notebook",
+  "description": "Save the prefilled caption for Gate.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#save"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 CAPTIONED"
+  }
+}
