@@ -1,0 +1,28 @@
+{
+  "component": "school-route-diagram",
+  "controls": [
+    {
+      "id": "route",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Route",
+      "value": "Gallery",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Gallery",
+          "label": "Gallery"
+        },
+        {
+          "value": "Picnic",
+          "label": "Picnic"
+        }
+      ]
+    }
+  ]
+}
