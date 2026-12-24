@@ -1,0 +1,18 @@
+{
+  "slug": "photo-icon-match",
+  "title": "Photo Icon Match",
+  "category": "Archive",
+  "description": "Match pairs of sample festival symbols with keyboard-accessible memory cards.",
+  "package": "@brajesh31-dev/chitose-ramune-photo-icon-match",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-icon-match.css",
+  "script": "photo-icon-match.js",
+  "art": "assets/photo-icon-match.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
