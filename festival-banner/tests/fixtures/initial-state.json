@@ -1,0 +1,21 @@
+{
+  "summary": "24 PX STRIPES",
+  "status": "",
+  "controls": {
+    "text": {
+      "value": "School Festival",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#147c8b",
+      "checked": null,
+      "disabled": false
+    },
+    "pitch": {
+      "value": "24",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
