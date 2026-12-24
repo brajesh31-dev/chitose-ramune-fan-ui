@@ -35,7 +35,16 @@
     "school-route-diagram",
     "album-bookmarks",
     "festival-vote",
-    "invitation-preview"
+    "invitation-preview",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "SUPPORT.md",
+    "NOTICE.md",
+    "docs",
+    "catalog.json",
+    "CITATION.cff"
   ],
   "repository": {
     "type": "git",
@@ -48,5 +57,19 @@
     "photo-collage",
     "friendship",
     "accessibility"
-  ]
+  ],
+  "private": true,
+  "scripts": {
+    "test": "node tools/verify-contracts.cjs",
+    "test:browser": "node tools/verify-all.cjs",
+    "test:examples": "node tools/test-examples.cjs",
+    "test:pack": "bash tools/verify-pack.sh",
+    "test:security": "node tools/verify-security.cjs",
+    "pack:code-only": "node tools/stage-code-packages.cjs",
+    "test:docs": "node tools/verify-doc-links.cjs"
+  },
+  "homepage": "https://brajesh31-dev.github.io/chitose-ramune-fan-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/chitose-ramune-fan-ui/issues"
+  }
 }
