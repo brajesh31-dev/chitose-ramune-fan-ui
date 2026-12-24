@@ -1,0 +1,11 @@
+{
+  "summary": "SUNNY PLAN",
+  "status": "",
+  "controls": {
+    "sky": {
+      "value": "Sunny",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
