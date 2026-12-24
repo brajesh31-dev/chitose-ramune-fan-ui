@@ -1,0 +1,15 @@
+{
+  "component": "citrus-tile-pattern",
+  "title": "Citrus Tile Pattern",
+  "description": "Color one tile and its horizontally mirrored counterpart.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Tile 1 color 1\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 COLORED"
+  }
+}
