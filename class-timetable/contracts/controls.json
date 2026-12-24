@@ -1,0 +1,61 @@
+{
+  "component": "class-timetable",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "type": "text",
+      "label": "Activity",
+      "value": "Banner workshop",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "start",
+      "tag": "input",
+      "type": "time",
+      "label": "Start",
+      "value": "10:00",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "end",
+      "tag": "input",
+      "type": "time",
+      "label": "End",
+      "value": "11:00",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add activity",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
