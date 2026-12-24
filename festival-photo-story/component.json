@@ -1,0 +1,18 @@
+{
+  "slug": "festival-photo-story",
+  "title": "Festival Photo Story",
+  "category": "Festival",
+  "description": "Arrange four original illustrated festival photos in a magazine collage, write captions, switch layout, export the story and undo edits.",
+  "package": "@brajesh31-dev/chitose-ramune-festival-photo-story",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "festival-photo-story.css",
+  "script": "festival-photo-story.js",
+  "art": "assets/festival-photo-story.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
