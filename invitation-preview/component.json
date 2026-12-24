@@ -1,0 +1,18 @@
+{
+  "slug": "invitation-preview",
+  "title": "Invitation Preview",
+  "category": "Archive",
+  "description": "Compose and preview a fictional school festival invitation without sending it.",
+  "package": "@brajesh31-dev/chitose-ramune-invitation-preview",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "invitation-preview.css",
+  "script": "invitation-preview.js",
+  "art": "assets/invitation-preview.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
