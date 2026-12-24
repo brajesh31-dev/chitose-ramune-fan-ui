@@ -1,0 +1,19 @@
+{
+  "component": "festival-vote",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo last vote",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
