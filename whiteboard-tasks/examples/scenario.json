@@ -1,0 +1,19 @@
+{
+  "component": "whiteboard-tasks",
+  "title": "Whiteboard Tasks",
+  "description": "Add and complete the prefilled Arrange photos task.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#board .card button:first-of-type"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/1 COMPLETE"
+  }
+}
