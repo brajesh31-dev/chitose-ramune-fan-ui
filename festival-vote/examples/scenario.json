@@ -1,0 +1,23 @@
+{
+  "component": "festival-vote",
+  "title": "Festival Vote",
+  "description": "Vote for two choices and undo the most recent one.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#choices button:first-child"
+    },
+    {
+      "kind": "click",
+      "selector": "#choices button:last-child"
+    },
+    {
+      "kind": "click",
+      "selector": "#undo"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 VOTES"
+  }
+}
