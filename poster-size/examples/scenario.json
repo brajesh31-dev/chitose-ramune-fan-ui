@@ -1,0 +1,16 @@
+{
+  "component": "poster-size",
+  "title": "Poster Size",
+  "description": "Set the width to 30 while retaining the sample height.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "30"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "900 SQUARE UNITS"
+  }
+}
