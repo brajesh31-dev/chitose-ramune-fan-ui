@@ -1,0 +1,16 @@
+{
+  "summary": "SPLIT LAYOUT",
+  "status": "",
+  "controls": {
+    "layout": {
+      "value": "split",
+      "checked": null,
+      "disabled": false
+    },
+    "title": {
+      "value": "Festival plan",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
