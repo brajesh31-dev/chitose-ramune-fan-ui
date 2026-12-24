@@ -1,0 +1,16 @@
+{
+  "component": "event-countdown",
+  "title": "Event Countdown",
+  "description": "Move event date to the sample today date.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#event",
+      "value": "2026-12-24"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "EVENT TODAY"
+  }
+}
