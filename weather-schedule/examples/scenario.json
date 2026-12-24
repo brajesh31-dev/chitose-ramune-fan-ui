@@ -1,0 +1,16 @@
+{
+  "component": "weather-schedule",
+  "title": "Weather Schedule",
+  "description": "Choose Rainy for a fictional alternate activity plan.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sky",
+      "value": "Rainy"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "RAINY PLAN"
+  }
+}
