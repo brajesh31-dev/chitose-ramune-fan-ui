@@ -1,0 +1,15 @@
+{
+  "component": "picnic-packing",
+  "title": "Picnic Packing",
+  "description": "Check Blanket in the sample packing list.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#items input:first-child"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 PACKED"
+  }
+}
