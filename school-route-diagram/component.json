@@ -1,0 +1,18 @@
+{
+  "slug": "school-route-diagram",
+  "title": "School Route Diagram",
+  "category": "Archive",
+  "description": "Select an imaginary festival walking route and highlight its decorative map segments, not real navigation.",
+  "package": "@brajesh31-dev/chitose-ramune-school-route-diagram",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "school-route-diagram.css",
+  "script": "school-route-diagram.js",
+  "art": "assets/school-route-diagram.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
