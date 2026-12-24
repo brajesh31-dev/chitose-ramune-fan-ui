@@ -1,0 +1,21 @@
+{
+  "summary": "26 CHARACTERS",
+  "status": "",
+  "controls": {
+    "text": {
+      "value": "A bright day with friends.",
+      "checked": null,
+      "disabled": false
+    },
+    "align": {
+      "value": "left",
+      "checked": null,
+      "disabled": false
+    },
+    "size": {
+      "value": "22",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
