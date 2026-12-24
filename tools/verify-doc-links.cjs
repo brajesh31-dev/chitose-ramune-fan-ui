@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),root=path.resolve(__dirname,'..'),cat=require('../catalog.json');
+const docs=[...fs.readdirSync(root).filter(f=>f.endsWith('.md')).map(f=>path.join(root,f)),...fs.readdirSync(path.join(root,'docs')).filter(f=>f.endsWith('.md')).map(f=>path.join(root,'docs',f))];
+for(const {slug} of cat.components){const p=path.join(root,slug);docs.push(path.join(p,'README.md'),path.join(p,'examples/README.md'));docs.push(...fs.readdirSync(path.join(p,'docs')).filter(f=>f.endsWith('.md')).map(f=>path.join(p,'docs',f)))}
+function strip(t){let fence=false;return t.split('\n').map(l=>{if(/^\s*(?:```|~~~)/.test(l)){fence=!fence;return ''}return fence?'':l}).join('\n')}
+function slug(s){return s.trim().toLowerCase().replace(/<[^>]*>/g,'').replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s+/g,'-')}
+let n=0,bad=[];
+for(const file of docs){const text=strip(fs.readFileSync(file,'utf8'));const links=[...text.matchAll(/!?\[[^\]\n]*\]\(([^)\n]+)\)/g)].map(x=>x[1]).concat([...text.matchAll(/<(?:img|a)\b[^>]*\b(?:src|href)=["']([^"']+)["']/gi)].map(x=>x[1]));for(const raw of links){const target=raw.trim().replace(/^<|>$/g,'');if(/^[a-z][a-z\d+.-]*:/i.test(target)||target.startsWith('//'))continue;n++;const [loc,anchor]=target.split('#'),dest=loc?path.resolve(path.dirname(file),decodeURIComponent(loc)):file;if((dest!==root&&!dest.startsWith(root+path.sep))||!fs.existsSync(dest)){bad.push(path.relative(root,file)+' -> '+target);continue}if(anchor&&dest.endsWith('.md')){const h=[...strip(fs.readFileSync(dest,'utf8')).matchAll(/^#{1,6}\s+(.+)$/gm)].map(m=>slug(m[1]));if(!h.includes(decodeURIComponent(anchor)))bad.push(path.relative(root,file)+' -> '+target)}}}
+assert.deepEqual(bad,[],'Broken documentation references');console.log(docs.length+' Markdown documents and '+n+' local links verified.');
