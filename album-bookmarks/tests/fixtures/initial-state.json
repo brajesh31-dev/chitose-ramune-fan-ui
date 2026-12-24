@@ -1,0 +1,21 @@
+{
+  "summary": "0 BOOKMARKS",
+  "status": "",
+  "controls": {
+    "page": {
+      "value": "8",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
