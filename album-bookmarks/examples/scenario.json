@@ -1,0 +1,19 @@
+{
+  "component": "album-bookmarks",
+  "title": "Album Bookmarks",
+  "description": "Add page eight twice to prove uniqueness.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 BOOKMARKS"
+  }
+}
