@@ -1,0 +1,16 @@
+{
+  "component": "school-route-diagram",
+  "title": "School Route Diagram",
+  "description": "Choose the picnic path on the imaginary diagram.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#route",
+      "value": "Picnic"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "Gate → Picnic → Stage"
+  }
+}
