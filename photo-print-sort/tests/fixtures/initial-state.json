@@ -1,0 +1,16 @@
+{
+  "summary": "4 PRINTS",
+  "status": "",
+  "controls": {
+    "sort": {
+      "value": "Time",
+      "checked": null,
+      "disabled": false
+    },
+    "only": {
+      "value": "on",
+      "checked": false,
+      "disabled": false
+    }
+  }
+}
