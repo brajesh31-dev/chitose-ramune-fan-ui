@@ -1,0 +1,21 @@
+{
+  "component": "invitation-preview",
+  "title": "Invitation Preview",
+  "description": "Change title, then clear place to mark preview incomplete.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Picnic day"
+    },
+    {
+      "kind": "value",
+      "selector": "#place",
+      "value": ""
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "INCOMPLETE"
+  }
+}
