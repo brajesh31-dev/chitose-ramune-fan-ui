@@ -1,0 +1,16 @@
+{
+  "component": "presentation-layout",
+  "title": "Presentation Layout",
+  "description": "Choose stacked classroom presentation layout.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#layout",
+      "value": "stacked"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "STACKED LAYOUT"
+  }
+}
