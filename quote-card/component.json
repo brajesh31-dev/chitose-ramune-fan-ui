@@ -1,0 +1,18 @@
+{
+  "slug": "quote-card",
+  "title": "Quote Card",
+  "category": "Classroom",
+  "description": "Set original text, visual alignment and font size for a sample magazine quote card.",
+  "package": "@brajesh31-dev/chitose-ramune-quote-card",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "quote-card.css",
+  "script": "quote-card.js",
+  "art": "assets/quote-card.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
