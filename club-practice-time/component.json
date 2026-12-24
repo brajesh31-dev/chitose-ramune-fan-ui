@@ -1,0 +1,18 @@
+{
+  "slug": "club-practice-time",
+  "title": "Club Practice Time",
+  "category": "Classroom",
+  "description": "Calculate sample club activity minutes across sessions and breaks.",
+  "package": "@brajesh31-dev/chitose-ramune-club-practice-time",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "club-practice-time.css",
+  "script": "club-practice-time.js",
+  "art": "assets/club-practice-time.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
