@@ -1,0 +1,18 @@
+{
+  "slug": "caption-notebook",
+  "title": "Caption Notebook",
+  "category": "Festival",
+  "description": "Edit sample captions for three photos and download the original caption collection.",
+  "package": "@brajesh31-dev/chitose-ramune-caption-notebook",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "caption-notebook.css",
+  "script": "caption-notebook.js",
+  "art": "assets/caption-notebook.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
