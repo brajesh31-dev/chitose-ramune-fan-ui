@@ -1,0 +1,19 @@
+{
+  "component": "photo-icon-match",
+  "title": "Photo Icon Match",
+  "description": "Reveal the fixed Sun pair.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Card 1\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Card 5\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/3 MATCHES · 1 MOVES"
+  }
+}
