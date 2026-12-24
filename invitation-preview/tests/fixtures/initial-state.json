@@ -1,0 +1,16 @@
+{
+  "summary": "PREVIEW COMPLETE",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "School Festival",
+      "checked": null,
+      "disabled": false
+    },
+    "place": {
+      "value": "School courtyard",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
