@@ -1,0 +1,15 @@
+# Quote Card: executable example
+
+Serve the repository via local HTTP (see [installation](../../docs/INSTALLATION.md)), then open `quote-card/examples/` in your browser. Press **Run sample** to apply the fixture to the embedded panel and compare the exact outcome. Press **Reload panel** before repeating. The harness loads only relative local files.
+
+Sample: Enter Hello and choose centered text.
+
+Expected: `5 CHARACTERS` at `#summary`. See [scenario syntax](../../docs/EXAMPLES.md) to adapt the example to your own licensed assets.
+
+## Practice and diagnose
+
+Enter Hello ⇒ 5 characters; choose center; size changes typography. Empty gives zero; emoji may count as multiple units.
+
+Native textarea/select/range; summary and visual text; no contrast guarantee with host override.
+
+The example has its own resettable in-page state and exact expected fixture. A changed control label or option may cause the harness to fail; compare native event dispatch and field state first. Rerun the interactive scenario from the original panel before changing fixture data. No official dialogue, publishing or export.
