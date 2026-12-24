@@ -1,0 +1,20 @@
+{
+  "component": "photo-icon-match",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "deck",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
