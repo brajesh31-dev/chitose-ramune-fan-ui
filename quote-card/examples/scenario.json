@@ -1,0 +1,21 @@
+{
+  "component": "quote-card",
+  "title": "Quote Card",
+  "description": "Enter Hello and choose centered text.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#text",
+      "value": "Hello"
+    },
+    {
+      "kind": "value",
+      "selector": "#align",
+      "value": "center"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5 CHARACTERS"
+  }
+}
