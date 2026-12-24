@@ -1,0 +1,74 @@
+{
+  "component": "caption-notebook",
+  "controls": [
+    {
+      "id": "photo",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Photo",
+      "value": "Gate",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Gate",
+          "label": "Gate"
+        },
+        {
+          "value": "Picnic",
+          "label": "Picnic"
+        },
+        {
+          "value": "Banner",
+          "label": "Banner"
+        }
+      ]
+    },
+    {
+      "id": "caption",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Caption",
+      "value": "Morning sunshine",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export captions",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
