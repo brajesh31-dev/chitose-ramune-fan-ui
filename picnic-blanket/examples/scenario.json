@@ -1,0 +1,15 @@
+{
+  "component": "picnic-blanket",
+  "title": "Picnic Blanket",
+  "description": "Mark the second picnic blanket spot.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Spot 2\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 PLACES"
+  }
+}
