@@ -1,0 +1,18 @@
+{
+  "slug": "whiteboard-tasks",
+  "title": "Whiteboard Tasks",
+  "category": "Classroom",
+  "description": "Add original sample class tasks, move them to complete and delete entries.",
+  "package": "@brajesh31-dev/chitose-ramune-whiteboard-tasks",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "whiteboard-tasks.css",
+  "script": "whiteboard-tasks.js",
+  "art": "assets/whiteboard-tasks.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
