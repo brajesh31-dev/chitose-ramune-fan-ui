@@ -1,0 +1,18 @@
+{
+  "slug": "ramune-color",
+  "title": "Ramune Color",
+  "category": "Picnic",
+  "description": "Change the decorative color and label of an imaginary soda bottle graphic.",
+  "package": "@brajesh31-dev/chitose-ramune-ramune-color",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "ramune-color.css",
+  "script": "ramune-color.js",
+  "art": "assets/ramune-color.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
