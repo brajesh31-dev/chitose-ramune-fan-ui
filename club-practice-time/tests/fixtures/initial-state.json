@@ -1,0 +1,21 @@
+{
+  "summary": "LIVE RESULT",
+  "status": "Fictional schedule arithmetic only.",
+  "controls": {
+    "count": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    },
+    "minutes": {
+      "value": "20",
+      "checked": null,
+      "disabled": false
+    },
+    "breaks": {
+      "value": "5",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
