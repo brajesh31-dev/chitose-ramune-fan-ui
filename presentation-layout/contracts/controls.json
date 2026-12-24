@@ -1,0 +1,46 @@
+{
+  "component": "presentation-layout",
+  "controls": [
+    {
+      "id": "layout",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Layout",
+      "value": "split",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "split",
+          "label": "split"
+        },
+        {
+          "value": "stacked",
+          "label": "stacked"
+        },
+        {
+          "value": "title",
+          "label": "title"
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "tag": "input",
+      "type": "text",
+      "label": "Heading",
+      "value": "Festival plan",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
