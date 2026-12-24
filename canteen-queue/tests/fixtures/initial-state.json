@@ -1,0 +1,21 @@
+{
+  "summary": "2 WAITING",
+  "status": "",
+  "controls": {
+    "next": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "serve": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
