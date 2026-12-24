@@ -1,0 +1,21 @@
+{
+  "summary": "LIVE RESULT",
+  "status": "Fictional quantity calculation, not dietary guidance.",
+  "controls": {
+    "people": {
+      "value": "8",
+      "checked": null,
+      "disabled": false
+    },
+    "servings": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    },
+    "extra": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
