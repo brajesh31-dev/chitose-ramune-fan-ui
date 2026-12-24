@@ -1,0 +1,129 @@
+{
+  "component": "festival-photo-story",
+  "controls": [
+    {
+      "id": "position",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Position",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Frame 1"
+        },
+        {
+          "value": "1",
+          "label": "Frame 2"
+        },
+        {
+          "value": "2",
+          "label": "Frame 3"
+        },
+        {
+          "value": "3",
+          "label": "Frame 4"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "tag": "button",
+      "type": "submit",
+      "label": "Swap selected print into frame",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "caption",
+      "tag": "input",
+      "type": "text",
+      "label": "Caption for selected print",
+      "value": "Morning at the gate",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save caption",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "layout",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Layout",
+      "value": "grid",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "grid",
+          "label": "Two-column collage"
+        },
+        {
+          "value": "strip",
+          "label": "Story strip"
+        }
+      ]
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export collage",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
