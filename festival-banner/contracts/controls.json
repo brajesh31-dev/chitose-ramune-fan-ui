@@ -1,0 +1,47 @@
+{
+  "component": "festival-banner",
+  "controls": [
+    {
+      "id": "text",
+      "tag": "input",
+      "type": "text",
+      "label": "Text",
+      "value": "School Festival",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Stripe",
+      "value": "#147c8b",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "pitch",
+      "tag": "input",
+      "type": "range",
+      "label": "Pitch",
+      "value": "24",
+      "checked": null,
+      "disabled": false,
+      "min": "8",
+      "max": "40",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
