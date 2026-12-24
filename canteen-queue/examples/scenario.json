@@ -1,0 +1,19 @@
+{
+  "component": "canteen-queue",
+  "title": "Canteen Queue",
+  "description": "Issue one number and serve the first queued order.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#next"
+    },
+    {
+      "kind": "click",
+      "selector": "#serve"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 WAITING"
+  }
+}
