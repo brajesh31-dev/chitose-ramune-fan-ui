@@ -1,0 +1,18 @@
+{
+  "slug": "presentation-layout",
+  "title": "Presentation Layout",
+  "category": "Classroom",
+  "description": "Switch sample classroom presentation between split, title and stacked layouts.",
+  "package": "@brajesh31-dev/chitose-ramune-presentation-layout",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "presentation-layout.css",
+  "script": "presentation-layout.js",
+  "art": "assets/presentation-layout.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
