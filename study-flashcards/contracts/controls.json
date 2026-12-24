@@ -1,0 +1,47 @@
+{
+  "component": "study-flashcards",
+  "controls": [
+    {
+      "id": "flip",
+      "tag": "button",
+      "type": "submit",
+      "label": "Flip card",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "prev",
+      "tag": "button",
+      "type": "submit",
+      "label": "Previous",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "next",
+      "tag": "button",
+      "type": "submit",
+      "label": "Next",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
