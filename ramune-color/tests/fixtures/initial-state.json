@@ -1,0 +1,16 @@
+{
+  "summary": "#79CFDC",
+  "status": "",
+  "controls": {
+    "color": {
+      "value": "#79cfdc",
+      "checked": null,
+      "disabled": false
+    },
+    "label": {
+      "value": "Summer",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
