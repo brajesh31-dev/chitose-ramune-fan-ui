@@ -1,0 +1,18 @@
+{
+  "slug": "album-bookmarks",
+  "title": "Album Bookmarks",
+  "category": "Archive",
+  "description": "Bookmark sample album pages without duplicates and export the sorted page list.",
+  "package": "@brajesh31-dev/chitose-ramune-album-bookmarks",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "album-bookmarks.css",
+  "script": "album-bookmarks.js",
+  "art": "assets/album-bookmarks.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
