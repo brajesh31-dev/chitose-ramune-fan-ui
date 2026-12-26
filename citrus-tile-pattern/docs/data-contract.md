@@ -6,7 +6,7 @@ Initial summary: **0 COLORED**. The source uses ephemeral local page state. Do n
 
 ## Input targets
 
-- `#mirror` (input, unlabeled visual button)
+- `#mirror` (native checkbox, Mirror across center)
 - `#reset` (button, Reset tiles)
 
 ## Application outputs
@@ -16,6 +16,10 @@ Initial summary: **0 COLORED**. The source uses ephemeral local page state. Do n
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `2 COLORED`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## Source-specific edge behavior
+
+Mirror across center is a labeled checkbox used on future tile activation only; toggling it does not retroactively symmetrize the grid. Paired column is the horizontal reflection in the same four-column row. Reset restores first palette entry on all tiles and retains mirror setting. Colored means nonzero palette index (all base tiles already visibly colored). Buttons are rebuilt, then focus is restored to the activated tile.
 
 ## State transitions and invariants
 
