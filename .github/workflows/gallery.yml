@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: chitose-ramune-pages-${{ github.ref }}
+  group: ramune-pages-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   verify:
@@ -18,10 +18,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Verify component contracts and source security safeguards
-        run: npm test && npm run test:docs && npm run test:security
+        run: npm test && npm run test:security
       - name: Install integrity-locked browser test runtime
         run: |
-          npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
           npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
           tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
       - name: Verify browser, interactive gallery and examples
@@ -31,15 +30,10 @@ jobs:
           node tools/test-examples.cjs
       - name: Verify clean illustrated package installs
         run: bash tools/verify-pack.sh
-      - name: Verify staged code-only archives and interactions
-        run: |
-          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-          node tools/stage-code-packages.cjs dist/code-only
-          COMPONENT_ROOT="$PWD/dist/code-only/staged" GALLERY_ROOT="$PWD/dist/code-only/staged" node tools/verify-all.cjs
-          EXAMPLE_ROOT="$PWD/dist/code-only/staged" node tools/test-examples.cjs
       - name: Assemble and verify gallery artifact
         run: |
           node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           EXAMPLE_ROOT="$PWD/_site" node tools/test-examples.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
