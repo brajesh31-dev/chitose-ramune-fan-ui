@@ -13,16 +13,24 @@ npm pack ./ramune-color --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-chitose-ramune-ramune-color-0.1.0.tgz
 ```
 
-For the code-only GitHub Packages edition, see [installation](../../docs/INSTALLATION.md). Once published, authenticate and run:
+## Separate software-only v0.1.1 preview
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, software notices and package metadata. It omits HTML, all artwork, neutral SVG replacements, examples and named fixtures. Supply compatible authorized native markup; these declarations do not create runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, the conditional coordinate is:
 
 ```sh
-npm install @brajesh31-dev/chitose-ramune-ramune-color@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/chitose-ramune-ramune-color@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The HTML, CSS and JS are sibling files. Keep their relative paths and asset directory intact; do not import the script as a framework package. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
+This is not evidence of current v0.1.1 publication. Public npm submission is deferred.
+
+See [collection installation](../../docs/INSTALLATION.md) for actual registry authentication and artifact evidence.
+
+For illustrated source, HTML/CSS/JS are sibling files; keep original relative asset paths intact. This does not describe the separate software-only payload. The immediately invoked script binds compatible native DOM, not a framework class, custom element or custom event API; declarations describe native references only. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
 
 ## Worked integration and source boundaries
 
 Color hex and label string regenerate SVG bottle path, label rectangle and text; summary uppercase hex. No state beyond input values.
 
-Serve the repository via loopback HTTP; open `ramune-color/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `#FFDB60`. A programmatic assignment alone is not an event. Repeat after Reload panel. Installed archives preserve the sibling file layout under `node_modules/@brajesh31-dev/chitose-ramune-ramune-color`. Keep illustrations in the same asset paths; use neutral code-only edition for software distribution. No drink recipe, brand asset, export.
+Serve the repository via loopback HTTP; open `ramune-color/examples/` and press Run sample once Ready is shown. The iframe harness dispatches actual native input/change or click events and checks `#summary` for `#FFDB60`. A programmatic assignment alone is not an event. Repeat after Reload panel. Historical illustrated source archives preserve the sibling file layout under `node_modules/@brajesh31-dev/chitose-ramune-ramune-color`. Keep original source illustrations at existing paths. The proposed v0.1.1 payload omits all HTML and artwork; use authorized compatible consumer markup and actual source-native event semantics. No drink recipe, brand asset, export.
