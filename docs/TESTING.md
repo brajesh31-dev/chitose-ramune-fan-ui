@@ -6,9 +6,8 @@ Use Node 20+ for development. Production demos have no runtime package dependenc
 npm test
 npm run test:security
 npm run test:pack
-npm ci --prefix tools/test-runtime --ignore-scripts
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
+# Use an already available compatible Playwright/Chromium runtime
+# Set PLAYWRIGHT_MODULE to installed module path if needed
 npm run test:browser
 npm run test:examples
 ```
@@ -27,8 +26,8 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Original browser | 25 standalone panels + gallery at three widths | 78 actual interaction/viewport cases |
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
-| Code-only staging | equivalent package set, neutral SVGs, SHA256/512 | 26 offline installs, approved archive paths |
-| Code-only browser & examples | same staged source and fixture behavior | 153 actual cases |
+| Historical neutral staging | earlier neutral SVG/HTML design | v0.1.0 evidence only, not candidate |
+| Proposed code-only consumer | exact installed JS/CSS bytes and paths; separate fixture markup | pending, 24 eligible candidates plus umbrella |
 | Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
 
 These counts describe the implemented suite, not a claim that future runs cannot fail. Source and code-only production runtimes have zero npm dependencies. The browser development runtime is version/integrity locked and audited independently. Advisory audit and managed browser downloads require access to their official services. If an installer fails, record the failure, do not claim managed CI success based only on an already-installed local browser.
@@ -59,6 +58,11 @@ A stale selector can fail after Role Tally or Highlight Arrangement regenerates 
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The umbrella must contain the gallery and all component package entry points. Standalone artifacts must include their own sibling CSS/JS, art, metadata, fixture, example and tests. The neutral staged variant must include SVG replacement rather than fan WebPs.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The historical source umbrella contains gallery and 25 chapter entrypoints; proposed code-only umbrella contains only 24 eligible original-runtime scopes and reviewed declarations/docs/license/metadata. Legacy source artifacts include CSS/JS, art, metadata, fixture, example and tests; the proposed candidate excludes markup/art/examples. Historical neutral stage included SVG replacement; proposed v0.1.1 has no markup, artwork, neutral replacements or examples.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
+
+
+## Deferred original-code consumer evidence
+
+Festival Photo Story remains source-only due to the existing CSS photo atlas dependency. Future approved scope is 24 eligible original JS/CSS and vetted existing declaration files plus umbrella, approved docs/license/metadata, no markup/art/replacements/examples. Verify exact installed runtime paths and original bytes with separately authorized source fixture documents, not source fallback, and preserve the rich existing tests. Historical neutral edition tests do not prove candidate readiness. Actual npm staging/polling/submission remain deferred.
