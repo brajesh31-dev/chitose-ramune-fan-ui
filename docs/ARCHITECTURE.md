@@ -91,3 +91,8 @@ Native title/date/place, text projections to output; completeness requires trimm
 **Accessible behavior:** Native labeled inputs and textual readiness; incomplete preview may still show partial data. No action sends it.
 
 **Boundary:** No invitation email, calendar sync, export. Read the [source guide](../invitation-preview/README.md), [fixture](../invitation-preview/examples/scenario.json) and [interaction test](../invitation-preview/tests/interaction.cjs).
+
+
+## Native document and candidate integration boundary
+
+The existing selector/type/fixture contracts document native observation, not exported runtime APIs. Festival Photo Story holds its photo identity, order, layout and caption model locally, with a CSS atlas dependency; it stays source-only. Proposed 24 eligible original runtimes require companion host-owned native markup rather than an installed complete page. Separate authorized source fixture markup/art from installed JS/CSS when verifying original-code packages.
