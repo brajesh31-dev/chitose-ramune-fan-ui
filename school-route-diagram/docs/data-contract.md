@@ -16,6 +16,10 @@ Initial summary: **Gate → Gallery → Stage**. The source uses ephemeral local
 
 The executable example expects `#summary` to become `Gate → Picnic → Stage`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+The two routes are fixed arrays of schematic vertex indices, not computed from coordinates. Every draw rebuilds the four sides of the diagram and highlights only edges connecting consecutive route vertices regardless of edge direction. Select changes the local summary and path, not a shortest path calculation, geolocation, real school map or travel distance. SVG coordinates are decorative units with no geographic meaning.
+
 ## State transitions and invariants
 
 Fixed four fictional nodes and two two-edge paths. Selection redraws SVG with thick active and thin other edges, textual route order.
