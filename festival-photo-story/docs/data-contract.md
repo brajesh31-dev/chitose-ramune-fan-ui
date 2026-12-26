@@ -27,6 +27,8 @@ The executable example expects `#summary` to become `4 UNIQUE PRINTS · STRIP`. 
 
 Four immutable photo indices, order permutation, independent caption array, selected index and layout grid/strip; snapshots clone order/captions/layout before accepted edits. Selection does not mutate arrangement; Undo restores edit only, not selected photo.
 
+**Source-specific lifecycle:** Selection and any successful move/save/layout/undo redraw set the caption field to stored caption for selected photo, so unsaved typing can be discarded. Only explicit Save trims and stores nonblank caption; empty save rejects without snapshot. Same-frame move no-op; accepted caption/move/layout snapshot order,captions,layout but not selected photo. Export reads stored caption array, not unsaved field, and writes festival-photo-story.json (layout, ordered prints photo/caption), not image bytes. Hardcoded art URL holds this chapter source-only.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 4 UNIQUE PRINTS · GRID |
