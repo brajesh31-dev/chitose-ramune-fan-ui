@@ -18,6 +18,10 @@ Initial summary: **1/3 · QUESTION**. The source uses ephemeral local page state
 
 The executable example expects `#card` to become `Blue-green`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Flip toggles the current side without moving the index. Previous and Next reset side to Question even when leaving a revealed answer. Navigation is disabled at endpoint by the native button property; the raw handlers do not separately clamp the index, so preserve ordinary enabled activation. The deck is fixed, not shuffled, graded or adapted.
+
 ## State transitions and invariants
 
 Three fixed [prompt,answer] pairs, index 0–2 and flip flag. Prev/Next reset flip false, disabled at ends.
