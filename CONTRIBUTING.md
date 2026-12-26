@@ -9,3 +9,9 @@ The collection welcomes independently useful improvements to controls, accessibi
 5. Provide exact reproduction and verification results in the pull request. Independent review is required where applicable; do not self-approve or bypass protections.
 
 See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [release process](docs/RELEASE.md). For security findings, follow [private reporting](SECURITY.md).
+
+## Source gallery and candidate distribution scope
+
+Preserve all 25 source controls, photo identity/layout/caption/undo logic and existing artwork. Festival Photo Story is source-only due to CSS art dependency. The separate deferred v0.1.1 original-JS/CSS candidate retains approved existing declarations/docs/license/metadata and no markup/art/neutral replacements/examples. Historical v0.1.0 remains intact. Do not use legacy publisher, old neutral archive tests, or source-runtime fallback as verified installed-package evidence.
+
+Keep all school, festival and picnic models fictional. Do not use real student data, real food safety or dietary advice, live weather/route predictions or actual invitations/votes. Use native inputs and the existing documented result semantics, not fake APIs.
