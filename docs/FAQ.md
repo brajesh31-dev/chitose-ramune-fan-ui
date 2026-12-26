@@ -81,3 +81,8 @@ Native title/date/place, text projections to output; completeness requires trimm
 **Accessible behavior:** Native labeled inputs and textual readiness; incomplete preview may still show partial data. No action sends it.
 
 **Boundary:** No invitation email, calendar sync, export. Read the [source guide](../invitation-preview/README.md), [fixture](../invitation-preview/examples/scenario.json) and [interaction test](../invitation-preview/tests/interaction.cjs).
+
+
+## Why is Festival Photo Story missing from proposed original-code package scope?
+
+It remains in the complete illustrated source gallery, with working captions and undo, but the existing CSS relies on a source artwork atlas for frame images. Proposed v0.1.1 contains no HTML or artwork; 24 other candidates plus umbrella are separately reviewed. Historical neutral-art/HTML v0.1.0 remains unchanged. No new publication is claimed.
