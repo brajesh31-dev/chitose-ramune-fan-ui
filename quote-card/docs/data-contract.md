@@ -18,6 +18,10 @@ Initial summary: **26 CHARACTERS**. The source uses ephemeral local page state. 
 
 The executable example expects `#summary` to become `5 CHARACTERS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+The character counter is JavaScript string length (UTF-16 code units), not a grapheme, word or byte count. Preview preserves whitespace in textContent; an empty quote is allowed. Alignment is a CSS text-align setting and size is CSS pixels, not a print measurement or proof of legibility. Provide your own original authorized short text; no export or publication.
+
 ## State transitions and invariants
 
 Text projected into quote, native alignment sets CSS textAlign and size sets fontSize. Summary text length counts JS UTF-16 units.
