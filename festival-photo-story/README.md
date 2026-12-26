@@ -4,7 +4,7 @@ Arrange four original illustrated festival photos in a magazine collage, write c
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional school festival only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-chitose-ramune-festival-photo-story-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new v0.1.1 preview): `npm install --offline ./brajesh31-dev-chitose-ramune-festival-photo-story-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,19 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-chitos
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/chitose-ramune-festival-photo-story@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+This chapter is held source-only from the new v0.1.1 original-code-only preview. The exact stylesheet hardcodes existing fan-inspired photo artwork and JS crops that sprite; preserve source art and historical v0.1.0 records unchanged. Do not strip or recreate artwork to evade the boundary. No new v0.1.1 registry install command; public npm submission is deferred.
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+See [collection installation](../docs/INSTALLATION.md) for actual registry authentication and evidence.
 
 ## Component model and actual behavior
 
 Four immutable photo indices, order permutation, independent caption array, selected index and layout grid/strip; snapshots clone order/captions/layout before accepted edits. Selection does not mutate arrangement; Undo restores edit only, not selected photo.
+
+### Source-specific state boundary
+
+Selection and any successful move/save/layout/undo redraw set the caption field to stored caption for selected photo, so unsaved typing can be discarded. Only explicit Save trims and stores nonblank caption; empty save rejects without snapshot. Same-frame move no-op; accepted caption/move/layout snapshot order,captions,layout but not selected photo. Export reads stored caption array, not unsaved field, and writes festival-photo-story.json (layout, ordered prints photo/caption), not image bytes. Hardcoded art URL holds this chapter source-only.
 
 ### Worked walkthrough
 
