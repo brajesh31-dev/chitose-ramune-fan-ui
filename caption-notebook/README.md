@@ -4,7 +4,7 @@ Edit sample captions for three photos and download the original caption collecti
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional school festival only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-chitose-ramune-caption-notebook-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new v0.1.1 preview): `npm install --offline ./brajesh31-dev-chitose-ramune-caption-notebook-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,27 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-chitos
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, software notices and package metadata. It omits HTML, all artwork, neutral SVG replacements, examples and named fixtures. Supply compatible authorized native markup; these declarations do not create runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, the conditional coordinate is:
 
 ```sh
-npm install @brajesh31-dev/chitose-ramune-caption-notebook@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/chitose-ramune-caption-notebook@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+This is not evidence of current v0.1.1 publication. Public npm submission is deferred.
+
+See [collection installation](../docs/INSTALLATION.md) for actual registry authentication and evidence.
 
 ## Component model and actual behavior
 
 Map keyed by fixed photo name, trimmed nonempty caption overwrites that key; no removal UI. Map iteration preserves first insertion order.
+
+### Source-specific state boundary
+
+Selecting another photo has no change listener and does not load its stored caption into input. Save reads current selected key and trimmed nonblank text, overwrites existing value without reordering key. Blank save silently does nothing (cannot remove a caption). Export remains enabled on empty Map and serializes {} to captions.json; otherwise object maps existing photo keys to strings with two-space indent/trailing newline. No image or remote gallery.
 
 ### Worked walkthrough
 
