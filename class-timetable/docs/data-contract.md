@@ -23,6 +23,8 @@ The executable example expects `#summary` to become `1 OVERLAPS`. The [typed sel
 
 Array contains Welcome 09:00–10:30. Add trims name and requires start/end with end>start. Derived sort by start and pairwise strict overlap count; adjacent windows do not conflict.
 
+**Source-specific lifecycle:** Duplicate names/windows are allowed; same-day intervals overlap if each starts before the other ends. Summary counts unordered overlapping pairs, not unique conflicting activities. Removal targets current captured object while duplicate names can create identical accessible Remove labels. Invalid empty/reversed window returns with status, and later valid edits/removals do not clear prior status; compare actual rows/count. No real appointment booking.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0 OVERLAPS |
