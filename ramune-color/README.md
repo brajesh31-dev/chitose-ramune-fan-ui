@@ -4,7 +4,7 @@ Change the decorative color and label of an imaginary soda bottle graphic.
 
 Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional school festival only.
 
-Install an existing local archive: `npm install --offline ./brajesh31-dev-chitose-ramune-ramune-color-0.1.0.tgz`.
+Install an existing historical illustrated local source archive (not the new v0.1.1 preview): `npm install --offline ./brajesh31-dev-chitose-ramune-ramune-color-0.1.0.tgz`.
 
 ## Examples, tests and contracts
 
@@ -13,17 +13,27 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-chitos
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+## Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, software notices and package metadata. It omits HTML, all artwork, neutral SVG replacements, examples and named fixtures. Supply compatible authorized native markup; these declarations do not create runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, the conditional coordinate is:
 
 ```sh
-npm install @brajesh31-dev/chitose-ramune-ramune-color@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/chitose-ramune-ramune-color@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+This is not evidence of current v0.1.1 publication. Public npm submission is deferred.
+
+See [collection installation](../docs/INSTALLATION.md) for actual registry authentication and evidence.
 
 ## Component model and actual behavior
 
 Color hex and label string regenerate SVG bottle path, label rectangle and text; summary uppercase hex. No state beyond input values.
+
+### Source-specific state boundary
+
+Bottle SVG redraw creates one generic path, label rectangle and text; color summary reflects bottle fill, label value renders literal and may be blank. No image export or real drink recipe, chemical/material composition, dietary or preparation guidance. The original decorative model has fixed label rectangle/text contrast, but arbitrary fill does not certify accessibility.
 
 ### Worked walkthrough
 
