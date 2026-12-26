@@ -18,6 +18,10 @@ Initial summary: **LIVE RESULT**. The source uses ephemeral local page state. Do
 
 The executable example expects `#result` to become `70 minutes`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+A blank Breaks field coerces to zero and passes the valid range; blank Count or Minutes becomes zero and fails its positive bound. Breaks are counted between sessions only (count minus one), not after last session. Invalid input replaces result, summary and status; valid edits restore all three. This is fictional schedule arithmetic, not real athletic programming, exertion or health advice.
+
 ## State transitions and invariants
 
 Integer count 1–20, minutes 1–120, breaks 0–30; count×minutes+(count−1)×break; blank breaks currently coerces zero. Invalid dash.
