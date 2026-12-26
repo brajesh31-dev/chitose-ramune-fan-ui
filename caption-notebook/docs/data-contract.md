@@ -23,6 +23,8 @@ The executable example expects `#summary` to become `1 CAPTIONED`. The [typed se
 
 Map keyed by fixed photo name, trimmed nonempty caption overwrites that key; no removal UI. Map iteration preserves first insertion order.
 
+**Source-specific lifecycle:** Selecting another photo has no change listener and does not load its stored caption into input. Save reads current selected key and trimmed nonblank text, overwrites existing value without reordering key. Blank save silently does nothing (cannot remove a caption). Export remains enabled on empty Map and serializes {} to captions.json; otherwise object maps existing photo keys to strings with two-space indent/trailing newline. No image or remote gallery.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0 CAPTIONED |
