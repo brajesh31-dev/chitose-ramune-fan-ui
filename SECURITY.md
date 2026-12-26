@@ -15,3 +15,7 @@ Describe the affected component or workflow, exact revision, browser/version, im
 The site consists of static HTML, CSS and browser JavaScript with no production npm dependencies. Tests install a pinned development browser runtime. Local UI samples are not intended for confidential records. Features that intentionally create local downloads are not uploads. Do not run untrusted modifications or use the test runner to browse arbitrary external pages.
 
 Security checks are a layer of defense, not an assurance of absence of vulnerabilities. See [threat model](docs/THREAT_MODEL.md) and [dependency maintenance](docs/DEPENDENCIES.md).
+
+## Original-code candidate integrity
+
+Preserve historical v0.1.0 artifacts. Festival Photo Story's CSS references the existing photo atlas and remains held source-only; strict proposed v0.1.1 excludes artwork, HTML, placeholders and examples. Review exact original JS/CSS/declaration paths, code docs/license and installed browser response provenance before any future authorized artifact release. Existing stage/publisher scripts are historical and do not authorize the new candidate. Actual npm staging, registry polling/submission and publication are deferred. Do not include real student photos, private school data, health/dietary records or credentials in tests.
