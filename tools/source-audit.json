@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "f60579005b90ebba932a0b520b0a470a2a81c277",
+  "repo": "brajesh31-dev/chitose-ramune-fan-ui",
+  "version": "0.1.1",
+  "licenseSha256": "6f99db0366eecc7b58b58e8ad0bf8ec04825d46fd29a59724b388e09a333c997",
+  "umbrellaBaseName": "chitose-ramune-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "festival-photo-story",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/festival-photo-story.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "festival-photo-story/festival-photo-story.js": "8391283d041dd5b801f1bdf54d05c622c035c48236d5e8f1713db4fa3c08065d",
+        "festival-photo-story/festival-photo-story.css": "e7d93e56b5da032f4297a2c46baf96ec2718916d7f066548b72f9fb15e9c7d20",
+        "festival-photo-story/types/component.d.ts": "608b31601d10239aae8d5f6536827d5066be85c84fc10900d69385fd478be6f7"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "photo-print-sort",
+      "baseName": "chitose-ramune-photo-print-sort",
+      "description": "Arrange sample festival photo prints by title, time or favorite status.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "prints",
+          "element": "div"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "Time"
+            },
+            {
+              "value": "Title"
+            },
+            {
+              "value": "Favorites"
+            }
+          ]
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "photo-print-sort/photo-print-sort.js": "51bc1ccdd1b32d97c48c402b2d54c34c97484e7984d1b786e16d87b11e5ab756",
+        "photo-print-sort/photo-print-sort.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "photo-print-sort/types/component.d.ts": "ca48fa41aa4cd8e353aae1f058564dc5af02961143abfaa08f1fce79057ee4cc"
+      }
+    },
+    {
+      "slug": "class-timetable",
+      "baseName": "chitose-ramune-class-timetable",
+      "description": "Add sample festival activities to a shared day and flag overlapping time windows.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "agenda",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Banner workshop",
+          "maxlength": "32"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "10:00"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "time",
+          "value": "11:00"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "class-timetable/class-timetable.js": "fe6d62ada558f528a573f74b6579bd9639d0aa6b08681cbf301d023af0ff5798",
+        "class-timetable/class-timetable.css": "b5c5fa9b4e9984af458035bade18ccf85345bda0747b09b41352f38be3e4d49d",
+        "class-timetable/types/component.d.ts": "6f9e7586f2d7165fb12dcefaf9fd17d2df7b03e142a16d5530765271397e367c"
+      }
+    },
+    {
+      "slug": "event-countdown",
+      "baseName": "chitose-ramune-event-countdown",
+      "description": "Calculate days between two selected sample festival dates.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "count",
+          "element": "div"
+        },
+        {
+          "id": "today",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "event",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-countdown/event-countdown.js": "f94c7d0de7138d1c717b974760a1afc493fccfd71f0c1bc19adbb2c29fc5e8c1",
+        "event-countdown/event-countdown.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "event-countdown/types/component.d.ts": "c7949e742ef41ef2faea9a36abf844d3aa58d438c4aab3f4de1beed6a21f75f7"
+      }
+    },
+    {
+      "slug": "poster-size",
+      "baseName": "chitose-ramune-poster-size",
+      "description": "Preview the area and ratio of a sample festival poster.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "10",
+          "max": "40"
+        },
+        {
+          "id": "height",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "10",
+          "max": "40"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "poster-size/poster-size.js": "33d74fcad9d6da765717de1af9039fcf91e19e7996f57cdba15a739516b36e53",
+        "poster-size/poster-size.css": "a7c27107bed067b9447758b2b2c1c8f9b09b2f041a4dabd48041947ddf435d95",
+        "poster-size/types/component.d.ts": "98f9c9c05766e298784cca76a0413b8fa75ab0434ab9dd641386fb6195c20093"
+      }
+    },
+    {
+      "slug": "festival-banner",
+      "baseName": "chitose-ramune-festival-banner",
+      "description": "Customize festival banner title, stripe color and stripe pitch in a live graphic preview.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "banner",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "input",
+          "value": "School Festival",
+          "maxlength": "32"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#147c8b"
+        },
+        {
+          "id": "pitch",
+          "element": "input",
+          "type": "range",
+          "value": "24",
+          "min": "8",
+          "max": "40"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-banner/festival-banner.js": "425b0d5c3de9cf7a66e26dc2263a1bd97fb2bc182d9fe0e6aa6d5631b15cb769",
+        "festival-banner/festival-banner.css": "d3e2071bc95126506eb9cd792df69ae083510d5e66f8e8ab6345f97aa00542b5",
+        "festival-banner/types/component.d.ts": "16dc02734b631c2cdae7cd1bce28bb9411fd2682a5cfc45bda276f37e00efcc6"
+      }
+    },
+    {
+      "slug": "caption-notebook",
+      "baseName": "chitose-ramune-caption-notebook",
+      "description": "Edit sample captions for three photos and download the original caption collection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "captions",
+          "element": "div"
+        },
+        {
+          "id": "photo",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gate"
+            },
+            {
+              "value": "Picnic"
+            },
+            {
+              "value": "Banner"
+            }
+          ]
+        },
+        {
+          "id": "caption",
+          "element": "textarea",
+          "maxlength": "60",
+          "value": "Morning sunshine"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "caption-notebook/caption-notebook.js": "c8ff995a6960010b1f67c3878ff6a204b19306df5a31177b8e8b20750786a4c8",
+        "caption-notebook/caption-notebook.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "caption-notebook/types/component.d.ts": "abed4f71c5403278c8c537bdd2ffd4a0d6b20a499d4a360c2d830d6ade133f62"
+      }
+    },
+    {
+      "slug": "picnic-blanket",
+      "baseName": "chitose-ramune-picnic-blanket",
+      "description": "Lay out sample picnic blanket spots and count the chosen places.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "blanket",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "picnic-blanket/picnic-blanket.js": "d02ba3943225d0cb37525e0689ced9a4a96dcb607eaf04687aacca6d53a357f2",
+        "picnic-blanket/picnic-blanket.css": "04c2fbd1da5f5113e0708393ee24bed4568019d229ed4e2adee7949d8e9fceae",
+        "picnic-blanket/types/component.d.ts": "7adb5126acae337076b650cf8ca951fc6ea6ab48903b22d5d01377f01f6d32f0"
+      }
+    },
+    {
+      "slug": "lunch-portions",
+      "baseName": "chitose-ramune-lunch-portions",
+      "description": "Calculate sample spare picnic portions from individual servings, guests and extra portions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "people",
+          "element": "input",
+          "type": "number",
+          "value": "8",
+          "min": "1",
+          "max": "40",
+          "step": "1"
+        },
+        {
+          "id": "servings",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "10",
+          "step": "1"
+        },
+        {
+          "id": "extra",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "20",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lunch-portions/lunch-portions.js": "a3847d4791f945e658067fb724b51f500fb434f1c14722417e79b01224946ed8",
+        "lunch-portions/lunch-portions.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "lunch-portions/types/component.d.ts": "e65310685ab248c054e62201f8de85f5e1805ecccd934f3ea89ac47aee1afdaf"
+      }
+    },
+    {
+      "slug": "canteen-queue",
+      "baseName": "chitose-ramune-canteen-queue",
+      "description": "Manage sample canteen order numbers with first-in serving and undo.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "serve",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "canteen-queue/canteen-queue.js": "100495a7b155dafba77c97b3826fa076fc4204cdf315868b767055ebea8da08e",
+        "canteen-queue/canteen-queue.css": "69845848ae912b846b8ca6c3ebabd6d5ae237c72b8cfde0a8a2ff28af9a9e6ac",
+        "canteen-queue/types/component.d.ts": "eec9523badf37ad27a1f040a012a937d86c747e9a1976c62552e50802e385e71"
+      }
+    },
+    {
+      "slug": "ramune-color",
+      "baseName": "chitose-ramune-ramune-color",
+      "description": "Change the decorative color and label of an imaginary soda bottle graphic.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bottle",
+          "element": "svg",
+          "viewbox": "0 0 200 260",
+          "aria-label": "Decorative soda bottle"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#79cfdc"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "Summer",
+          "maxlength": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ramune-color/ramune-color.js": "06b7a1084ca6b36e6bb0d751095447a3a215a11e2dc69dfd1e6a517f356b9183",
+        "ramune-color/ramune-color.css": "69845848ae912b846b8ca6c3ebabd6d5ae237c72b8cfde0a8a2ff28af9a9e6ac",
+        "ramune-color/types/component.d.ts": "05210297da6390dffd21994d3662321229cc7c9e82bcdd0d68e20618bac58d80"
+      }
+    },
+    {
+      "slug": "picnic-packing",
+      "baseName": "chitose-ramune-picnic-packing",
+      "description": "Check sample picnic equipment, track item progress and reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "meter",
+          "element": "progress",
+          "max": "4"
+        },
+        {
+          "id": "items",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "picnic-packing/picnic-packing.js": "16eb6aca507a0950cdef7b46e74a0c97d8ce6ab77e104da2731250a43a50a9b7",
+        "picnic-packing/picnic-packing.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "picnic-packing/types/component.d.ts": "9c168bcf68d2a728d9f869bf02a8dd091eddc4516830a1c2046dbf0d7979f429"
+      }
+    },
+    {
+      "slug": "weather-schedule",
+      "baseName": "chitose-ramune-weather-schedule",
+      "description": "Choose an imaginary weather scenario and see alternate sample festival activity cards.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "plans",
+          "element": "div"
+        },
+        {
+          "id": "sky",
+          "element": "select",
+          "options": [
+            {
+              "value": "Sunny"
+            },
+            {
+              "value": "Cloudy"
+            },
+            {
+              "value": "Rainy"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "weather-schedule/weather-schedule.js": "baf27e83894a56da080493771c320c1ecc52171caa6a5024e50f44bf008a707a",
+        "weather-schedule/weather-schedule.css": "b5c5fa9b4e9984af458035bade18ccf85345bda0747b09b41352f38be3e4d49d",
+        "weather-schedule/types/component.d.ts": "d8c075e4e1d646c80a089abfbfab4a6e99b19c483923fe5359f0f572ee27ece4"
+      }
+    },
+    {
+      "slug": "study-flashcards",
+      "baseName": "chitose-ramune-study-flashcards",
+      "description": "Review original sample vocabulary flashcards, flip the answer and move through the deck.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "card",
+          "element": "div"
+        },
+        {
+          "id": "flip",
+          "element": "button"
+        },
+        {
+          "id": "prev",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-flashcards/study-flashcards.js": "fd096dc103ca6ee69c104a8f6cde77096e3cbe36203ee21df38b0f97a97583ab",
+        "study-flashcards/study-flashcards.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "study-flashcards/types/component.d.ts": "d8df1a58e41cb0bc5513222a48ff0bf69d220473ee6412d4314a954087775f91"
+      }
+    },
+    {
+      "slug": "classroom-booklist",
+      "baseName": "chitose-ramune-classroom-booklist",
+      "description": "Track sample classroom books still to read, with independent completion and filtering.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "classroom-booklist/classroom-booklist.js": "a033309caacf1745daac60d9fc9d3f7d3a0de179cc3f58fb8bd8eaecef118778",
+        "classroom-booklist/classroom-booklist.css": "69845848ae912b846b8ca6c3ebabd6d5ae237c72b8cfde0a8a2ff28af9a9e6ac",
+        "classroom-booklist/types/component.d.ts": "b96ae858cb754fa45a9a05ab361c06839551811d65bcddb3dbca3f98428fc43e"
+      }
+    },
+    {
+      "slug": "quote-card",
+      "baseName": "chitose-ramune-quote-card",
+      "description": "Set original text, visual alignment and font size for a sample magazine quote card.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "quote",
+          "element": "div"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "80",
+          "value": "A sample card for the school festival."
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "left"
+            },
+            {
+              "value": "center"
+            },
+            {
+              "value": "right"
+            }
+          ]
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "22",
+          "min": "18",
+          "max": "35"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "quote-card/quote-card.js": "d0cb502c44d1e3f0e4d61b54e561874e6ef8b851ad48f2e446a4c57da0d524f7",
+        "quote-card/quote-card.css": "69845848ae912b846b8ca6c3ebabd6d5ae237c72b8cfde0a8a2ff28af9a9e6ac",
+        "quote-card/types/component.d.ts": "f178179ba9e99c4abebb3401918de80e68e1bf2bc09c6c59b614504c5cea2aaa"
+      }
+    },
+    {
+      "slug": "whiteboard-tasks",
+      "baseName": "chitose-ramune-whiteboard-tasks",
+      "description": "Add original sample class tasks, move them to complete and delete entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "task",
+          "element": "input",
+          "value": "Arrange photos",
+          "maxlength": "28"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "whiteboard-tasks/whiteboard-tasks.js": "f2568aea7d18e83a3b2807ee4c819b276229c660735bee1290c3f60133d4c85b",
+        "whiteboard-tasks/whiteboard-tasks.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "whiteboard-tasks/types/component.d.ts": "d4b5fdf38de02fbdee042cc32dc2ab85dac8dcca15dc37fe05633908b3b1e437"
+      }
+    },
+    {
+      "slug": "club-practice-time",
+      "baseName": "chitose-ramune-club-practice-time",
+      "description": "Calculate sample club activity minutes across sessions and breaks.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "20",
+          "step": "1"
+        },
+        {
+          "id": "minutes",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "1",
+          "max": "120",
+          "step": "1"
+        },
+        {
+          "id": "breaks",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "0",
+          "max": "30",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-practice-time/club-practice-time.js": "ac37f4009f1830baf67510785832d3ec4ee4430458a0a468f25eee281a5e7835",
+        "club-practice-time/club-practice-time.css": "b5c5fa9b4e9984af458035bade18ccf85345bda0747b09b41352f38be3e4d49d",
+        "club-practice-time/types/component.d.ts": "66307b8cd274def8f04726dc1ad4b6b82f5b3043dbb1f7d513d3ef545eeb65d2"
+      }
+    },
+    {
+      "slug": "presentation-layout",
+      "baseName": "chitose-ramune-presentation-layout",
+      "description": "Switch sample classroom presentation between split, title and stacked layouts.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "slide",
+          "element": "div"
+        },
+        {
+          "id": "heading",
+          "element": "strong"
+        },
+        {
+          "id": "content",
+          "element": "div"
+        },
+        {
+          "id": "layout",
+          "element": "select",
+          "options": [
+            {
+              "value": "split"
+            },
+            {
+              "value": "stacked"
+            },
+            {
+              "value": "title"
+            }
+          ]
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Festival plan",
+          "maxlength": "32"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "presentation-layout/presentation-layout.js": "a23b84eb36c4d78ea17ced5d50364f588f79a277ff1a797e52143fe5658c38d9",
+        "presentation-layout/presentation-layout.css": "0db6bfbbad38c08d1a44bd45ad272694c80a49a173adbb544760d46743f30a02",
+        "presentation-layout/types/component.d.ts": "2c2c81d50100ca845e93fd13f62b38554ebba6ffac70ca127ca9b1e3d4b7077a"
+      }
+    },
+    {
+      "slug": "citrus-tile-pattern",
+      "baseName": "chitose-ramune-citrus-tile-pattern",
+      "description": "Cycle decorative citrus colors in a symmetric grid pattern.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "citrus-tile-pattern/citrus-tile-pattern.js": "d0cb369a5fcdebd4c4f596ca8c15d45512785445f64f17c8084cefcfd90d9a02",
+        "citrus-tile-pattern/citrus-tile-pattern.css": "0da54a0f235a7c13c336ca9b364af040490de03a6c26a3fa02be7627179a5e7c",
+        "citrus-tile-pattern/types/component.d.ts": "65349e492d2891493fda3a7c949928fabe2425af8f41464886adc514be69c536"
+      }
+    },
+    {
+      "slug": "photo-icon-match",
+      "baseName": "chitose-ramune-photo-icon-match",
+      "description": "Match pairs of sample festival symbols with keyboard-accessible memory cards.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "deck",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "photo-icon-match/photo-icon-match.js": "457c1520204f194c43dc8a126def289361b9b7c42566903a4843a121c2a36d08",
+        "photo-icon-match/photo-icon-match.css": "b42965001c280d3bb15f0e3c2e26e5a7f411e05db41f21b40c63357f9e00601e",
+        "photo-icon-match/types/component.d.ts": "ab238184140d23fe7eb9f57276a8a6142e0d5df45d483342f0f6454114129700"
+      }
+    },
+    {
+      "slug": "school-route-diagram",
+      "baseName": "chitose-ramune-school-route-diagram",
+      "description": "Select an imaginary festival walking route and highlight its decorative map segments, not real navigation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "map",
+          "element": "svg",
+          "viewbox": "0 0 300 210",
+          "aria-label": "Imaginary school festival route"
+        },
+        {
+          "id": "route",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gallery"
+            },
+            {
+              "value": "Picnic"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "school-route-diagram/school-route-diagram.js": "835b685d6c270d28094709facaa8e86d874b1746006e0affe2af2e7b3993a0d8",
+        "school-route-diagram/school-route-diagram.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "school-route-diagram/types/component.d.ts": "12c2887e437fbbd0f79714e3b761102c1b206a345ea8da28f168a2ca9ccd8b42"
+      }
+    },
+    {
+      "slug": "album-bookmarks",
+      "baseName": "chitose-ramune-album-bookmarks",
+      "description": "Bookmark sample album pages without duplicates and export the sorted page list.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pages",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "8",
+          "min": "1",
+          "max": "40"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "album-bookmarks/album-bookmarks.js": "e254a2973109c38fcbb401aee81547e2ce96945998b77da055762483f31683bb",
+        "album-bookmarks/album-bookmarks.css": "b5c5fa9b4e9984af458035bade18ccf85345bda0747b09b41352f38be3e4d49d",
+        "album-bookmarks/types/component.d.ts": "310119118deb1dbe85e10c7b60f1f93366cf055cbe64c3f512e481917b09b0cc"
+      }
+    },
+    {
+      "slug": "festival-vote",
+      "baseName": "chitose-ramune-festival-vote",
+      "description": "Tally sample anonymous local votes for original festival options, with undo and no external submissions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "results",
+          "element": "div"
+        },
+        {
+          "id": "choices",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-vote/festival-vote.js": "dc6dcae72e14f990214ed9255637e91b0e15f6137611bad33f119ab8442aa29f",
+        "festival-vote/festival-vote.css": "8dcd7a331b3bfb1fca8cfbe321b053e6ca70f38e5240d4ca8f5b2e9b2aaa8559",
+        "festival-vote/types/component.d.ts": "c7a8b46d7d7969f29674a2c78385078aee48820ee1d3eff5ee4af5c20b164a72"
+      }
+    },
+    {
+      "slug": "invitation-preview",
+      "baseName": "chitose-ramune-invitation-preview",
+      "description": "Compose and preview a fictional school festival invitation without sending it.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "invite",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "date-out",
+          "element": "p"
+        },
+        {
+          "id": "place-out",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "School Festival",
+          "maxlength": "36"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "place",
+          "element": "input",
+          "value": "School courtyard",
+          "maxlength": "32"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "invitation-preview/invitation-preview.js": "bd0e80b1144661164674290e4e5c346d55648bbd5086d04f9e63fdf8dad01f5c",
+        "invitation-preview/invitation-preview.css": "d00c9652d560d01967f0089ffbfedd00a751df8cf02644f913d69b3875f5df54",
+        "invitation-preview/types/component.d.ts": "84502ea2373865c7fdb913669233fda9b648027abfa109ff0572c2b9cbb27f5a"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Quote Card has neutral consumer-authored sample text with no franchise quotation attribution. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
