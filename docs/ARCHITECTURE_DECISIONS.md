@@ -20,9 +20,9 @@
 
 **Context:** Original fan-inspired artwork is part of the illustrated gallery but software licensing excludes that art and underlying anime property.
 
-**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Separate staging replaces WebPs with neutral geometric SVGs, rewrites relative references, validates code-only archive content and digests, and tests staged functionality again. Only explicit GitHub Packages registry and manual release workflows may publish intended code-only assets.
+**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 stage replaced WebPs with neutral geometry and included HTML. Proposed deferred v0.1.1 instead excludes artwork, markup and examples, holds Festival Photo Story, and requires exact reviewed original-runtime/declaration bytes and installed interaction verification.
 
-**Tradeoffs:** The neutral edition looks different but preserves interaction; local illustrated archive and registry edition have different visual rights boundaries. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
+**Tradeoffs:** Historical neutral edition used alternate visual presentation. Proposed v0.1.1 has no markup or artwork; compatible host-owned markup and licensed independent visuals are required. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
 
 ## ADR-04 — verified main and independently reviewable paths
 
