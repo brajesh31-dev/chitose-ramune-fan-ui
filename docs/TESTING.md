@@ -58,7 +58,7 @@ A stale selector can fail after Role Tally or Highlight Arrangement regenerates 
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The historical source umbrella contains gallery and 25 chapter entrypoints; proposed code-only umbrella contains only 24 eligible original-runtime scopes and reviewed declarations/docs/license/metadata. Legacy source artifacts include CSS/JS, art, metadata, fixture, example and tests; the proposed candidate excludes markup/art/examples. Historical neutral stage included SVG replacement; proposed v0.1.1 has no markup, artwork, neutral replacements or examples.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The historical source umbrella contains gallery and 25 chapter entrypoints; proposed code-only umbrella contains only 24 eligible original-runtime scopes and reviewed declarations/docs/license/metadata. Legacy source artifacts include CSS/JS, art, metadata, fixture, example and tests; the proposed candidate excludes markup/art/examples. Historical neutral stage included SVG replacement; verified v0.1.1 has no markup, artwork, neutral replacements or examples.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
 
@@ -66,3 +66,5 @@ Before dispatching any publication, ensure the checked archive is the actual one
 ## Deferred original-code consumer evidence
 
 Festival Photo Story remains source-only due to the existing CSS photo atlas dependency. Future approved scope is 24 eligible original JS/CSS and vetted existing declaration files plus umbrella, approved docs/license/metadata, no markup/art/replacements/examples. Verify exact installed runtime paths and original bytes with separately authorized source fixture documents, not source fallback, and preserve the rich existing tests. Historical neutral edition tests do not prove candidate readiness. Actual npm staging/polling/submission remain deferred.
+
+The verified installed individual and umbrella tests passed 144 browser cases (72 per mode). See [distribution inventory](STAGING-INVENTORY.md).
