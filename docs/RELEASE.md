@@ -1,15 +1,15 @@
-# Historical release and deferred candidate gates
+# Historical release and verified v0.1.1 gates
 
-The historical v0.1.0 archive/package edition used neutral geometric artwork and HTML. Preserve existing versions and release/tag history. Proposed v0.1.1 is a separate strict original-code-only candidate; no new publication is verified and actual npm staging/submission is deferred.
+The historical v0.1.0 archive/package edition used neutral geometric artwork and HTML. Preserve existing versions and release/tag history. Verified v0.1.1 is a separate strict original-code-only edition with 25 new public GitHub package versions and named releases; actual public npm staging/submission is deferred.
 
-## Proposed scope and source preservation
+## Verified scope and source preservation
 
 - Keep 25 original standalone controls and 26 source artwork files in the illustrated source/gallery.
 - Hold Festival Photo Story source-only because its CSS uses the source photo atlas. Removing artwork without adaptation leaves a visual dependency; do not replace it to bypass current review.
-- The remaining 24 technical candidates and one umbrella (25 proposed artifacts) need exact original-code content and path audit.
+- The remaining 24 eligible controls plus one umbrella (25 GitHub artifacts) passed exact original-code content and path audit.
 - Include audited original JS/CSS, existing type-only declarations, approved code-focused docs/license and necessary metadata.
 - Exclude HTML, original artwork, neutral SVG replacements, examples, held runtime and unauthorized content.
-- Actual npm staging, polling, login, submission and new publication remain deferred.
+- Actual public npm staging, polling, login and submission remain deferred; new GitHub publication is verified.
 
 The old neutral stage/publisher script belongs to the historical v0.1.0 edition. Do not use it as strict v0.1.1 verification, overwrite previous artifacts or bypass protections. Offline scope variants are local archive checks only, not registry authorization.
 
@@ -37,3 +37,7 @@ See [packages](PACKAGES.md), [installation](INSTALLATION.md), [testing](TESTING.
 ## Exact-source original-code preview workflow
 
 The revised GitHub-only manual release workflow requires the exact verified main commit and successful source, installed archive and gallery gates, with actual CodeQL review before publication. It can publish only 24 eligible independent original-code components and umbrella as named v0.1.1 previews, with a tarball, evidence JSON and checksum attachment for each. The historical v0.1.0 versions and umbrella release remain intact. No public npm stage or submission is performed.
+
+## Verified publication
+
+[Distribution inventory](STAGING-INVENTORY.md) records public GitHub versions, named releases and exact attachment evidence.
