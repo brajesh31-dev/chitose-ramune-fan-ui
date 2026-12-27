@@ -385,7 +385,7 @@ The source audit verifies 24 eligible original JS/CSS controls and existing type
 
 ## Verified v0.1.1 distribution
 
-The [distribution inventory](docs/STAGING-INVENTORY.md) records 25 new public GitHub package versions, 25 named releases and all 75 matching release attachments. The 50 public npm scope archives are prepared offline, not submitted. All 26 earlier v0.1.0 package versions remain intact. The Pages deployment passed; the 51-route public sitemap check initially returned HTTP 404 and remains unverified directly.
+The [distribution inventory](docs/STAGING-INVENTORY.md) records 25 new public GitHub package versions, 25 named releases and all 75 matching release attachments. The 50 public npm scope archives are prepared offline, not submitted. All 26 earlier v0.1.0 package versions remain intact. The Pages deployment passed. After an initial HTTP 404, the final deployed sitemap, all 51 canonical routes and robots.txt returned HTTP 200.
 
 With authorized GitHub Packages authentication, the verified umbrella install command is:
 
