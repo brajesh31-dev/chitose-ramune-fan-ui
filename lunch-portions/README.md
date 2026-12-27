@@ -15,15 +15,15 @@ Install an existing historical illustrated local source archive (not the new v0.
 
 ## Separate v0.1.1 distribution boundary
 
-Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, software notices and package metadata. It omits HTML, all artwork, neutral SVG replacements, examples and named fixtures. Supply compatible authorized native markup; these declarations do not create runtime module exports.
+Historical v0.1.0 source and release/package records remain unchanged. The separate verified v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, software notices and package metadata. It omits HTML, all artwork, neutral SVG replacements, examples and named fixtures. Supply compatible authorized native markup; these declarations do not create runtime module exports.
 
-After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, the conditional coordinate is:
+The verified GitHub Packages v0.1.1 install command, after authentication, is:
 
 ```sh
 npm install @brajesh31-dev/chitose-ramune-lunch-portions@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is not evidence of current v0.1.1 publication. Public npm submission is deferred.
+GitHub Packages v0.1.1 publication is verified. Public npm submission is deferred.
 
 See [collection installation](../docs/INSTALLATION.md) for actual registry authentication and evidence.
 
