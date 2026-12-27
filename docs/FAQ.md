@@ -1,6 +1,6 @@
 # Frequently asked integration and state questions
 
-Is it official? No. Do examples need accounts? No. Do they need a server? Fixture-backed examples need same-origin HTTP, standalone HTML can open locally. Does refresh preserve data? No; current document state resets. Code-only candidates contain SVG placeholders, not fan images. Why can a result remain invalid? Check the specific control state below.
+Is it official? No. Do examples need accounts? No. Do they need a server? Fixture-backed examples need same-origin HTTP, standalone HTML can open locally. Does refresh preserve data? No; current document state resets. Historical v0.1.0 used neutral SVG placeholders; strict v0.1.1 contains no artwork. Why can a result remain invalid? Check the specific control state below.
 
 ## Festival Photo Story
 
@@ -85,4 +85,4 @@ Native title/date/place, text projections to output; completeness requires trimm
 
 ## Why is Festival Photo Story missing from proposed original-code package scope?
 
-It remains in the complete illustrated source gallery, with working captions and undo, but the existing CSS relies on a source artwork atlas for frame images. Proposed v0.1.1 contains no HTML or artwork; 24 other candidates plus umbrella are separately reviewed. Historical neutral-art/HTML v0.1.0 remains unchanged. No new publication is claimed.
+It remains in the complete illustrated source gallery, with working captions and undo, but the existing CSS relies on a source artwork atlas for frame images. Verified v0.1.1 contains no HTML or artwork; 24 other controls plus umbrella are verified in the GitHub registry. Historical neutral-art/HTML v0.1.0 remains unchanged. Public npm submission remains deferred.
