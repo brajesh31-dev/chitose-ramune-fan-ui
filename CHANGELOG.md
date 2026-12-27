@@ -11,6 +11,6 @@
 
 Preserve the existing historical release and package versions; no new availability or publication is asserted.
 
-## v0.1.1 — deferred proposed original-code-only candidate
+## v0.1.1 — verified original-code preview
 
-Preserve all 25 source controls and 26 illustrated assets. Hold Festival Photo Story because its existing CSS depends on the source artwork atlas. The other 24 candidate JS/CSS runtimes and umbrella use reviewed existing type declarations plus approved code-focused docs/license/metadata, no HTML, artwork, neutral replacement SVG or examples. Legacy neutral edition remains unchanged; actual npm staging, polling, submission and new release publication remain deferred.
+Preserve all 25 source controls and 26 illustrated assets. Hold Festival Photo Story because its existing CSS depends on the source artwork atlas. The other 24 candidate JS/CSS runtimes and umbrella use reviewed existing type declarations plus approved code-focused docs/license/metadata, no HTML, artwork, neutral replacement SVG or examples. Legacy neutral edition remains unchanged; Public npm staging, polling and submission remain deferred; the new GitHub publication is verified.
