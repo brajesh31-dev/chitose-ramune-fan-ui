@@ -8,17 +8,21 @@ Obtain an authorized source checkout and run a loopback-only static HTTP server 
 
 Open http://127.0.0.1:8080/. Use the four chapter filters, search or standalone link; the active iframe loads the same local native document. Keep the relative source tree intact. Fixture-backed example pages need HTTP for their local scenario JSON. Production native controls do not need npm dependencies, framework build or login.
 
-Try [Festival Photo Story](../festival-photo-story/index.html) as an existing source demonstration: move a photo identity, edit its caption and change layout, then Undo. It preserves local identities rather than making copies. Its CSS references the existing photo artwork atlas, so it is held source-only under proposed v0.1.1. Its source behavior and artwork stay unchanged.
+Try [Festival Photo Story](../festival-photo-story/index.html) as an existing source demonstration: move a photo identity, edit its caption and change layout, then Undo. It preserves local identities rather than making copies. Its CSS references the existing photo artwork atlas, so it is held source-only under verified v0.1.1. Its source behavior and artwork stay unchanged.
 
-## Historical edition and deferred candidate
+## Historical edition and verified v0.1.1
 
-Historical v0.1.0 used neutral geometric artwork and HTML. Preserve existing release/package versions and assets. Proposed v0.1.1 instead contains audited original JS/CSS, reviewed existing declaration files, code-focused docs/license and metadata; no markup, all artwork including neutral SVG replacement, examples or held runtime. The other 24 technical candidates plus umbrella require exact rights/content review.
+Historical v0.1.0 used neutral geometric artwork and HTML. Preserve existing release/package versions and assets. Verified v0.1.1 instead contains audited original JS/CSS, reviewed existing declaration files, code-focused docs/license and metadata; no markup, all artwork including neutral SVG replacement, examples or held runtime. The other 24 eligible controls plus umbrella passed exact source review and are published on GitHub.
 
-Actual npm staging, login, registry polling, submission and new publication are deferred. Only when an actual reviewed local original-code archive exists and use is separately authorized, install its exact path in a clean consumer with lifecycle scripts disabled and offline operation:
+Public npm staging, login, polling and submission remain deferred. Download a verified GitHub release archive, check its digest and install its exact path in a clean consumer with lifecycle scripts disabled and offline operation:
 
     npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-The example path is conditional, not a confirmed artifact or permission to prepare one now. Do not authenticate or guess registry availability for a proposed version.
+Use the exact release file from the [verified inventory](STAGING-INVENTORY.md). With appropriate GitHub Packages authentication, install the umbrella:
+
+    npm install @brajesh31-dev/chitose-ramune-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+
+Each eligible component guide contains its verified install command. Public npm submissions are deferred.
 
 ## Host-owned native document
 
@@ -32,6 +36,6 @@ A strict candidate package does not include a runnable illustrated page or subst
 - Example cannot load: use loopback HTTP and correct relative JSON fixture.
 - Native input not responding: check required ID, execution order and native input/change event semantics.
 - Candidate art/HTML absent: intentional, host presentation must be supplied separately.
-- Candidate version not available: source remains accessible; do not poll registries, log in unnecessarily or substitute registry hosts.
+- If GitHub Packages is inaccessible, use an exact reviewed release archive or authorized source. Public npm submission remains deferred.
 
 All picnic, classroom and festival records are fictional, not real food, dietary, weather, safety or school advice. Do not enter personal details or confidential records. See [testing](TESTING.md), [architecture](ARCHITECTURE.md), [packages](PACKAGES.md) and [privacy](PRIVACY.md).
