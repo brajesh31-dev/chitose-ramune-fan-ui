@@ -4,7 +4,7 @@
 
 Expected result: `#summary` contains `1 CAPTIONED`. If it differs, compare the [scenario](../examples/scenario.json) and [initial-state fixture](../tests/fixtures/initial-state.json). Confirm that the expected native form event was dispatched (a programmatic value assignment alone does not fire input/change).
 
-**Illustration missing?** Check that `assets/caption-notebook.webp` exists in the illustrated source checkout; this asset belongs to illustrated source. The proposed v0.1.1 code-only preview intentionally omits HTML and all artwork, including neutral replacements; test actual JS/CSS in compatible authorized markup rather than expecting an illustrated standalone scene.
+**Illustration missing?** Check that `assets/caption-notebook.webp` exists in the illustrated source checkout; this asset belongs to illustrated source. The verified v0.1.1 code-only preview intentionally omits HTML and all artwork, including neutral replacements; test actual JS/CSS in compatible authorized markup rather than expecting an illustrated standalone scene.
 
 **No export?** Use explicit Export captions; inspect captions.json, which can be {} if nothing saved and contains stored title keys and literal caption values. Do not include real private photos or notes.
 
