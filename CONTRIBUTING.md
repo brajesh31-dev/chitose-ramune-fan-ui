@@ -12,6 +12,6 @@ See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [releas
 
 ## Source gallery and candidate distribution scope
 
-Preserve all 25 source controls, photo identity/layout/caption/undo logic and existing artwork. Festival Photo Story is source-only due to CSS art dependency. The separate deferred v0.1.1 original-JS/CSS candidate retains approved existing declarations/docs/license/metadata and no markup/art/neutral replacements/examples. Historical v0.1.0 remains intact. Do not use legacy publisher, old neutral archive tests, or source-runtime fallback as verified installed-package evidence.
+Preserve all 25 source controls, photo identity/layout/caption/undo logic and existing artwork. Festival Photo Story is source-only due to CSS art dependency. The separate verified v0.1.1 original-JS/CSS candidate retains approved existing declarations/docs/license/metadata and no markup/art/neutral replacements/examples. Historical v0.1.0 remains intact. Do not use legacy publisher, old neutral archive tests, or source-runtime fallback as verified installed-package evidence.
 
 Keep all school, festival and picnic models fictional. Do not use real student data, real food safety or dietary advice, live weather/route predictions or actual invitations/votes. Use native inputs and the existing documented result semantics, not fake APIs.
