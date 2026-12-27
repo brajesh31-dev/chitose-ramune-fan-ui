@@ -4,7 +4,7 @@
 
 Expected result: `#summary` contains `#FFDB60`. If it differs, compare the [scenario](../examples/scenario.json) and [initial-state fixture](../tests/fixtures/initial-state.json). Confirm that the expected native form event was dispatched (a programmatic value assignment alone does not fire input/change).
 
-**Illustration missing?** Check that `assets/ramune-color.webp` exists in the illustrated source checkout; this asset belongs to illustrated source. The proposed v0.1.1 code-only preview intentionally omits HTML and all artwork, including neutral replacements; test actual JS/CSS in compatible authorized markup rather than expecting an illustrated standalone scene.
+**Illustration missing?** Check that `assets/ramune-color.webp` exists in the illustrated source checkout; this asset belongs to illustrated source. The verified v0.1.1 code-only preview intentionally omits HTML and all artwork, including neutral replacements; test actual JS/CSS in compatible authorized markup rather than expecting an illustrated standalone scene.
 
 **No export?** This panel has no file download action; use the observable local state, not an expected export. Never enter sensitive data.
 
