@@ -44,19 +44,19 @@ Open http://127.0.0.1:8080/ in a browser. Standalone pages also launch directly 
 
 The existing 25-control illustrated source gallery uses 26 original fan-inspired WebPs; private source manifests describe the complete chapter/fixture layout. An illustrated full-source local archive is not an original-code-only registry package.
 
-Historical v0.1.0 used the earlier neutral geometry and HTML archive design. Preserve historical release/package versions and existing source/art. The proposed v0.1.1 is a narrower deferred original-code-only scope: reviewed original JS/CSS runtime, audited existing type-only declarations, approved code-focused docs/license and necessary metadata; no HTML, source/neutral artwork, replacement SVGs or examples.
+Historical v0.1.0 used the earlier neutral geometry and HTML archive design. Preserve historical release/package versions and existing source/art. The verified v0.1.1 is a narrower verified original-code-only scope: reviewed original JS/CSS runtime, audited existing type-only declarations, approved code-focused docs/license and necessary metadata; no HTML, source/neutral artwork, replacement SVGs or examples.
 
-**Festival Photo Story remains source-only** because its CSS relies on the existing illustrated photo atlas. The other 24 controls plus one umbrella are technical candidates pending exact original-code review. The source gallery remains all 25 controls. Do not replace its art to circumvent the candidate hold.
+**Festival Photo Story remains source-only** because its CSS relies on the existing illustrated photo atlas. The other 24 controls plus one umbrella passed exact original-code review. The source gallery remains all 25 controls. Do not replace its art to circumvent the candidate hold.
 
-Actual npm staging, registry polling, login, submission and new publication remain deferred. When a specific approved local original-code-only archive exists and is separately authorized, install its actual file offline in a clean consumer with scripts disabled:
+Public npm staging, registry polling, login and submission remain deferred. All 25 new GitHub Packages v0.1.1 versions are verified. Download an exact reviewed GitHub release archive and install its actual file offline:
 
     npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-This is a conditional local placeholder, not an available artifact or permission to prepare it today. Read [installation](docs/INSTALLATION.md) and [package editions](docs/PACKAGES.md).
+Use the exact downloaded archive path; verify its checksum against the release attachment before installation. Read [installation](docs/INSTALLATION.md) and [package editions](docs/PACKAGES.md).
 
 ## Component catalog
 
-Each item below has its own illustrated source, exact example, state guide and historical archive context. The sample outcome is part of its existing fixture. Proposed v0.1.1 candidate identities are deferred, not actual install commands or availability claims; Festival Photo Story is source-only.
+Each item below has its own illustrated source, exact example, state guide and historical archive context. The sample outcome is part of its existing fixture. Verified v0.1.1 GitHub Packages installation commands are in the eligible component guides; Festival Photo Story is source-only.
 
 ### Festival
 
@@ -78,7 +78,7 @@ Arrange sample festival photo prints by title, time or favorite status. Favorite
 
 [Standalone](photo-print-sort/index.html) · [Guide](photo-print-sort/README.md) · [Example](photo-print-sort/examples/index.html) · [Data contract](photo-print-sort/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-photo-print-sort@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-photo-print-sort@0.1.1` (verified GitHub Packages).
 
 #### Class Timetable
 
@@ -88,7 +88,7 @@ Add sample festival activities to a shared day and flag overlapping time windows
 
 [Standalone](class-timetable/index.html) · [Guide](class-timetable/README.md) · [Example](class-timetable/examples/index.html) · [Data contract](class-timetable/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-class-timetable@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-class-timetable@0.1.1` (verified GitHub Packages).
 
 #### Event Countdown
 
@@ -98,7 +98,7 @@ Calculate days between two selected sample festival dates. Initial six days, eve
 
 [Standalone](event-countdown/index.html) · [Guide](event-countdown/README.md) · [Example](event-countdown/examples/index.html) · [Data contract](event-countdown/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-event-countdown@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-event-countdown@0.1.1` (verified GitHub Packages).
 
 #### Poster Size
 
@@ -108,7 +108,7 @@ Preview the area and ratio of a sample festival poster. Width 30 with height 30 
 
 [Standalone](poster-size/index.html) · [Guide](poster-size/README.md) · [Example](poster-size/examples/index.html) · [Data contract](poster-size/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-poster-size@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-poster-size@0.1.1` (verified GitHub Packages).
 
 #### Festival Banner
 
@@ -118,7 +118,7 @@ Customize festival banner title, stripe color and stripe pitch in a live graphic
 
 [Standalone](festival-banner/index.html) · [Guide](festival-banner/README.md) · [Example](festival-banner/examples/index.html) · [Data contract](festival-banner/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-festival-banner@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-festival-banner@0.1.1` (verified GitHub Packages).
 
 #### Caption Notebook
 
@@ -128,7 +128,7 @@ Edit sample captions for three photos and download the original caption collecti
 
 [Standalone](caption-notebook/index.html) · [Guide](caption-notebook/README.md) · [Example](caption-notebook/examples/index.html) · [Data contract](caption-notebook/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-caption-notebook@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-caption-notebook@0.1.1` (verified GitHub Packages).
 
 ### Picnic
 
@@ -140,7 +140,7 @@ Lay out sample picnic blanket spots and count the chosen places. Toggle Spot 2: 
 
 [Standalone](picnic-blanket/index.html) · [Guide](picnic-blanket/README.md) · [Example](picnic-blanket/examples/index.html) · [Data contract](picnic-blanket/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-picnic-blanket@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-picnic-blanket@0.1.1` (verified GitHub Packages).
 
 #### Lunch Portions
 
@@ -150,7 +150,7 @@ Calculate sample spare picnic portions from individual servings, guests and extr
 
 [Standalone](lunch-portions/index.html) · [Guide](lunch-portions/README.md) · [Example](lunch-portions/examples/index.html) · [Data contract](lunch-portions/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-lunch-portions@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-lunch-portions@0.1.1` (verified GitHub Packages).
 
 #### Canteen Queue
 
@@ -160,7 +160,7 @@ Manage sample canteen order numbers with first-in serving and undo. Issue 103, s
 
 [Standalone](canteen-queue/index.html) · [Guide](canteen-queue/README.md) · [Example](canteen-queue/examples/index.html) · [Data contract](canteen-queue/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-canteen-queue@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-canteen-queue@0.1.1` (verified GitHub Packages).
 
 #### Ramune Color
 
@@ -170,7 +170,7 @@ Change the decorative color and label of an imaginary soda bottle graphic. Set #
 
 [Standalone](ramune-color/index.html) · [Guide](ramune-color/README.md) · [Example](ramune-color/examples/index.html) · [Data contract](ramune-color/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-ramune-color@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-ramune-color@0.1.1` (verified GitHub Packages).
 
 #### Picnic Packing
 
@@ -180,7 +180,7 @@ Check sample picnic equipment, track item progress and reset. Check Blanket give
 
 [Standalone](picnic-packing/index.html) · [Guide](picnic-packing/README.md) · [Example](picnic-packing/examples/index.html) · [Data contract](picnic-packing/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-picnic-packing@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-picnic-packing@0.1.1` (verified GitHub Packages).
 
 #### Weather Schedule
 
@@ -190,7 +190,7 @@ Choose an imaginary weather scenario and see alternate sample festival activity 
 
 [Standalone](weather-schedule/index.html) · [Guide](weather-schedule/README.md) · [Example](weather-schedule/examples/index.html) · [Data contract](weather-schedule/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-weather-schedule@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-weather-schedule@0.1.1` (verified GitHub Packages).
 
 ### Classroom
 
@@ -202,7 +202,7 @@ Review original sample vocabulary flashcards, flip the answer and move through t
 
 [Standalone](study-flashcards/index.html) · [Guide](study-flashcards/README.md) · [Example](study-flashcards/examples/index.html) · [Data contract](study-flashcards/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-study-flashcards@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-study-flashcards@0.1.1` (verified GitHub Packages).
 
 #### Classroom Booklist
 
@@ -212,7 +212,7 @@ Track sample classroom books still to read, with independent completion and filt
 
 [Standalone](classroom-booklist/index.html) · [Guide](classroom-booklist/README.md) · [Example](classroom-booklist/examples/index.html) · [Data contract](classroom-booklist/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-classroom-booklist@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-classroom-booklist@0.1.1` (verified GitHub Packages).
 
 #### Quote Card
 
@@ -222,7 +222,7 @@ Set original text, visual alignment and font size for a sample magazine quote ca
 
 [Standalone](quote-card/index.html) · [Guide](quote-card/README.md) · [Example](quote-card/examples/index.html) · [Data contract](quote-card/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-quote-card@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-quote-card@0.1.1` (verified GitHub Packages).
 
 #### Whiteboard Tasks
 
@@ -232,7 +232,7 @@ Add original sample class tasks, move them to complete and delete entries. Add A
 
 [Standalone](whiteboard-tasks/index.html) · [Guide](whiteboard-tasks/README.md) · [Example](whiteboard-tasks/examples/index.html) · [Data contract](whiteboard-tasks/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-whiteboard-tasks@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-whiteboard-tasks@0.1.1` (verified GitHub Packages).
 
 #### Club Practice Time
 
@@ -242,7 +242,7 @@ Calculate sample club activity minutes across sessions and breaks. Initial 95; c
 
 [Standalone](club-practice-time/index.html) · [Guide](club-practice-time/README.md) · [Example](club-practice-time/examples/index.html) · [Data contract](club-practice-time/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-club-practice-time@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-club-practice-time@0.1.1` (verified GitHub Packages).
 
 #### Presentation Layout
 
@@ -252,7 +252,7 @@ Switch sample classroom presentation between split, title and stacked layouts. S
 
 [Standalone](presentation-layout/index.html) · [Guide](presentation-layout/README.md) · [Example](presentation-layout/examples/index.html) · [Data contract](presentation-layout/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-presentation-layout@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-presentation-layout@0.1.1` (verified GitHub Packages).
 
 ### Archive
 
@@ -264,7 +264,7 @@ Cycle decorative citrus colors in a symmetric grid pattern. Default mirror enabl
 
 [Standalone](citrus-tile-pattern/index.html) · [Guide](citrus-tile-pattern/README.md) · [Example](citrus-tile-pattern/examples/index.html) · [Data contract](citrus-tile-pattern/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-citrus-tile-pattern@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-citrus-tile-pattern@0.1.1` (verified GitHub Packages).
 
 #### Photo Icon Match
 
@@ -274,7 +274,7 @@ Match pairs of sample festival symbols with keyboard-accessible memory cards. Ca
 
 [Standalone](photo-icon-match/index.html) · [Guide](photo-icon-match/README.md) · [Example](photo-icon-match/examples/index.html) · [Data contract](photo-icon-match/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-photo-icon-match@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-photo-icon-match@0.1.1` (verified GitHub Packages).
 
 #### School Route Diagram
 
@@ -284,7 +284,7 @@ Select an imaginary festival walking route and highlight its decorative map segm
 
 [Standalone](school-route-diagram/index.html) · [Guide](school-route-diagram/README.md) · [Example](school-route-diagram/examples/index.html) · [Data contract](school-route-diagram/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-school-route-diagram@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-school-route-diagram@0.1.1` (verified GitHub Packages).
 
 #### Album Bookmarks
 
@@ -294,7 +294,7 @@ Bookmark sample album pages without duplicates and export the sorted page list. 
 
 [Standalone](album-bookmarks/index.html) · [Guide](album-bookmarks/README.md) · [Example](album-bookmarks/examples/index.html) · [Data contract](album-bookmarks/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-album-bookmarks@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-album-bookmarks@0.1.1` (verified GitHub Packages).
 
 #### Festival Vote
 
@@ -304,7 +304,7 @@ Tally sample anonymous local votes for original festival options, with undo and 
 
 [Standalone](festival-vote/index.html) · [Guide](festival-vote/README.md) · [Example](festival-vote/examples/index.html) · [Data contract](festival-vote/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-festival-vote@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-festival-vote@0.1.1` (verified GitHub Packages).
 
 #### Invitation Preview
 
@@ -314,7 +314,7 @@ Compose and preview a fictional school festival invitation without sending it. T
 
 [Standalone](invitation-preview/index.html) · [Guide](invitation-preview/README.md) · [Example](invitation-preview/examples/index.html) · [Data contract](invitation-preview/docs/data-contract.md)
 
-Proposed candidate identity: `@brajesh31-dev/chitose-ramune-invitation-preview@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/chitose-ramune-invitation-preview@0.1.1` (verified GitHub Packages).
 
 ## Embedding and source architecture
 
@@ -336,7 +336,7 @@ npm run test:browser
 npm run test:examples
 npm run test:pack
 ```
-The gated browser suite runs each independent component and gallery at 930, 390 and 320 CSS pixels, including reduced motion. Each example checks its own scenario at all three widths. Historical neutral-edition tests validated the prior archive layout. Proposed v0.1.1 requires original JS/CSS/declaration provenance, archive digests and real installed consumer outcomes with separate authorized fixtures. Actual npm staging and submission remain deferred. Read [testing](docs/TESTING.md) before extending the gates. A built Pages artifact is separately checked; the artifact has only runtime and examples, no installed development dependencies.
+The gated browser suite runs each independent component and gallery at 930, 390 and 320 CSS pixels, including reduced motion. Each example checks its own scenario at all three widths. Historical neutral-edition tests validated the prior archive layout. Verified v0.1.1 requires original JS/CSS/declaration provenance, archive digests and real installed consumer outcomes with separate authorized fixtures. Actual npm staging and submission remain deferred. Read [testing](docs/TESTING.md) before extending the gates. A built Pages artifact is separately checked; the artifact has only runtime and examples, no installed development dependencies.
 
 ## Design and accessibility
 
@@ -346,7 +346,7 @@ The visual system is a warm, approachable school magazine with aqua glass, cobal
 
 All 25 component scripts run in the current browser document. There is no analytics, external API, payment, sign-in, real vote submission or invitation sending. Some controls provide a user-initiated local JSON download. Do not enter personal data or real school records. See [security](SECURITY.md), [privacy](docs/PRIVACY.md) and [threat model](docs/THREAT_MODEL.md). Development-only Playwright is locked and audited; read-only security checks do not create independent update branches.
 
-Source and historical neutral-edition tests are separate from proposed strict candidate verification. The old stage/publisher scripts belong to v0.1.0; do not invoke them for v0.1.1. Pages, candidate archive and verified package/release publication are distinct. Actual npm staging, registry polling and submissions remain deferred. No new release or package availability is claimed.
+Source and historical neutral-edition tests are separate from the verified strict v0.1.1 edition. The old stage/publisher scripts belong to v0.1.0; do not invoke them for v0.1.1. Pages, candidate archive and verified package/release publication are distinct. Actual npm staging, registry polling and submissions remain deferred. The 25 new GitHub package versions and named releases are verified; public npm remains deferred.
 
 The [MIT license](LICENSE) covers original software only; fan-inspired art and series references are not relicensed. Underlying anime rights remain with their respective owners.
 
@@ -354,7 +354,7 @@ The [MIT license](LICENSE) covers original software only; fan-inspired art and s
 
 The current native scripts are document-level IIFEs, not framework exports or custom-element factories. Existing type files describe actual selectors, fixture action and expected output; they do not define runtime CustomEvent APIs or an import constructor. Keep required DOM IDs unique and use independent documents/iframes as the existing isolation model. Hosts must supply compatible native markup and licensed assets for any future approved code-only use.
 
-Festival Photo Story's CSS uses an existing artwork atlas to map photo identity to selected frame. Its underlying order, caption, layout and undo behavior remains in the illustrated source. It is excluded from the proposed strict candidate due to its asset coupling, not removed or simplified.
+Festival Photo Story's CSS uses an existing artwork atlas to map photo identity to selected frame. Its underlying order, caption, layout and undo behavior remains in the illustrated source. It is excluded from the verified strict edition due to its asset coupling, not removed or simplified.
 
 ```mermaid
 flowchart LR
@@ -370,7 +370,7 @@ flowchart LR
   I --> F
 ```
 
-The proposed JS/CSS-only candidate lacks HTML, source and neutral imagery, gallery and examples. Compatible independently authorized source markup/art can be test-only fixtures outside a future local package. Installed consumer verification must compare actual loaded JS/CSS paths and response bytes with approved original source, preserve audited existing declaration bytes, and assert native outcomes. Fail on source-runtime fallback. Historical neutral-edition and source gallery tests do not substitute for this stricter artifact verification. All models remain fictional, including food portions, weather schedule, classroom, route and event planning. They provide no real dietary, health, weather prediction, unsafe activity or external service advice.
+The verified JS/CSS-only edition lacks HTML, source and neutral imagery, gallery and examples. Compatible independently authorized source markup/art can be test-only fixtures outside a future local package. Installed consumer verification must compare actual loaded JS/CSS paths and response bytes with approved original source, preserve audited existing declaration bytes, and assert native outcomes. Fail on source-runtime fallback. Historical neutral-edition and source gallery tests do not substitute for this stricter artifact verification. All models remain fictional, including food portions, weather schedule, classroom, route and event planning. They provide no real dietary, health, weather prediction, unsafe activity or external service advice.
 
 ## Documentation
 
@@ -382,3 +382,11 @@ The proposed JS/CSS-only candidate lacks HTML, source and neutral imagery, galle
 ## Original-code archive preparation
 
 The source audit verifies 24 eligible original JS/CSS controls and existing type-only declaration files; Festival Photo Story stays source-only in the new edition because its CSS refers to artwork. All 75 deterministic archive variants including umbrella packages passed independent offline installation, 432 original source/type byte comparisons and 651 installed export resolutions. See [audit roster](tools/source-audit.json), [package editions](docs/PACKAGES.md) and [release](docs/RELEASE.md). All 25 illustrated source controls remain unchanged. Public npm submissions are deferred; historical v0.1.0 remains preserved.
+
+## Verified v0.1.1 distribution
+
+The [distribution inventory](docs/STAGING-INVENTORY.md) records 25 new public GitHub package versions, 25 named releases and all 75 matching release attachments. The 50 public npm scope archives are prepared offline, not submitted. All 26 earlier v0.1.0 package versions remain intact. The Pages deployment passed; the 51-route public sitemap check initially returned HTTP 404 and remains unverified directly.
+
+With authorized GitHub Packages authentication, the verified umbrella install command is:
+
+    npm install @brajesh31-dev/chitose-ramune-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
