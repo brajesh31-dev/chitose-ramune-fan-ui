@@ -16,6 +16,6 @@ The [GitHub-only publication workflow](https://github.com/brajesh31-dev/chitose-
 
 ## Verification and security
 
-Exact source, strict TypeScript, gallery/Pages, 144 installed browser tests, locked dependency audit and both GitHub Actions and JavaScript/TypeScript CodeQL analyses passed. Zero open CodeQL, Dependabot and secret alerts. The Pages build generated 51 canonical routes, sitemap and robots metadata, and the hosted Pages workflow succeeded. Direct public sitemap verification initially returned HTTP 404; direct route availability remains unverified. Direct CDN validation remains deferred.
+Exact source, strict TypeScript, gallery/Pages, 144 installed browser tests, locked dependency audit and both GitHub Actions and JavaScript/TypeScript CodeQL analyses passed. Zero open CodeQL, Dependabot and secret alerts. The Pages build generated 51 canonical routes, sitemap and robots metadata, and the hosted Pages workflow succeeded. The first direct public sitemap returned HTTP 404; after the final Pages deployment, the sitemap and all 51 canonical URLs plus robots.txt returned HTTP 200. Direct CDN validation remains deferred.
 
 All 50 public npm archive variants are prepared offline, not submitted. Archive readiness is not a reservation or registry publication. See [installation](INSTALLATION.md), [package editions](PACKAGES.md), [release](RELEASE.md) and [testing](TESTING.md).
